@@ -1,0 +1,56 @@
+{
+  "name": "component-build-system",
+  "version": "1.0.0",
+  "description": "Build system for generating JS and CSS from React components",
+  "type": "module",
+  "scripts": {
+    "build:js": "vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+
+    "build": "npm run build:external && npm run build:standalone",
+    "build:external": "cross-env BUILD_MODE=external npm run build:js && npm run build:css:external",
+    "build:standalone": "cross-env BUILD_MODE=standalone npm run build:js && npm run build:css:standalone",
+    
+    "build:css:external": "node scripts/build-css.js external",
+    "build:css:standalone": "node scripts/build-css.js standalone",
+
+    "sync": "node scripts/sync-to-s3.js",
+    "sync:cjs": "node scripts/sync-to-s3-cjs.js",
+
+    "build-and-sync": "npm run build && npm run sync",
+    
+    "scan-templates": "node scripts/template-scanner.js",
+    "sync-to-db": "node scripts/template-sync-api.js",
+    "sync-to-db-preview": "node scripts/template-sync-api.js --preview",
+
+    "build-and-sync-all": "npm run build && npm run sync-to-db && npm run sync",
+
+    "scan-new": "node scripts/new-template-scanner.js",
+    "sync-new": "node scripts/new-template-sync-api.js",
+    "build-and-sync-new": "npm run build && npm run sync-new && npm run sync"
+  },
+  "dependencies": {
+    "aws-sdk": "^2.1692.0",
+    "dotenv": "^16.0.0",
+    "axios": "^1.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.0.0",
+    "vite": "^4.4.0",
+    "glob": "^10.3.0",
+    "tailwindcss": "^3.3.0",
+    "postcss": "^8.4.24",
+    "postcss-cli": "^10.1.0",
+    "autoprefixer": "^10.4.14",
+    "@types/node": "^18.0.0",
+    "cross-env": "^10.0.0"
+  },
+  "peerDependencies": {
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "files": [
+    "dist"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "About",
+  "props_schema": {
+    "sectionTitle": "object",
+    "description": "object", 
+    "features": "array",
+    "image": "object",
+    "fontAwesome": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template1/components/About/About.bundle.js",
+      "css": "external/template1/components/About/About.css"
+    },
+    "standalone": {
+      "js": "standalone/template1/components/About/About.standalone.bundle.js",
+      "css": "standalone/template1/components/About/About.standalone.css"
+    }
+  }
+}

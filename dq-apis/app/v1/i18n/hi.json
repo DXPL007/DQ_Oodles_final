@@ -1,0 +1,51 @@
+{
+  "auth": {
+    "successMessage": "सफलतापूर्वक लॉग इन हुआ",
+    "unauthorizedAccess": "अनधिकृत पहुँच!",
+    "internalServerError": "आंतरिक सर्वर त्रुटि",
+    "invalidEmail": "अमान्य ईमेल पता। कृपया जांचें और पुनः प्रयास करें",
+    "invalidEmailAndPassword": "अमान्य ईमेल और पासवर्ड",
+    "accountDeactivated": "आपका खाता निष्क्रिय कर दिया गया है। कृपया प्रशासक से संपर्क करें",
+    "incorrectCredentials": "पासवर्ड और ईमेल का संयोजन मान्य नहीं है",
+    "recoveryCodeSent": "हमने ईमेल पर रिकवरी कोड भेज दिया है",
+    "passwordResetSuccess": "आपने सफलतापूर्वक पासवर्ड रीसेट कर लिया है",
+    "verificationLinkUsed": "यह सत्यापन लिंक पहले ही उपयोग किया जा चुका है",
+    "updatePasswordLinkUsed": "यह पासवर्ड अपडेट करने का लिंक पहले ही इस्तेमाल किया जा चुका है",
+    "confirmPasswordMismatch": "पुष्टि पासवर्ड मेल नहीं खाता",
+    "routeNotFound": "ओह, ऐसा लगता है कि वेबसाइट पर कोई रूट नहीं है",
+    "tokenExpired": "आपका टोकन समाप्त हो गया है। कृपया पुनः लॉग इन करें।",
+    "verifyAccount": "आपका खाता सत्यापित नहीं है। कृपया अपना खाता सत्यापित करें।",
+    "accountVerificationSuccess": "खाता सत्यापन सफल हुआ",
+    "accountAlreadyVerified": "आपका खाता पहले से ही सत्यापित है",
+    "accountVerificationLinkResend": "खाता सत्यापन लिंक फिर से भेजा गया है।",
+    "passwordChangeSuccess": "पासवर्ड सफलतापूर्वक बदल दिया गया"
+  },
+  "user": {
+    "notFound": "उपयोगकर्ता नहीं मिला",
+    "updateSuccess": "उपयोगकर्ता सफलतापूर्वक अपडेट किया गया",
+    "createSuccess": "उपयोगकर्ता सफलतापूर्वक बनाया गया",
+    "deleteSuccess": "उपयोगकर्ता सफलतापूर्वक हटाया गया",
+    "updateProfileSuccess": "आपकी प्रोफ़ाइल सफलतापूर्वक अपडेट की गई"
+  },
+  "store": {
+    "notFound": "स्टोर नहीं मिला",
+    "updateSuccess": "स्टोर को सफलतापूर्वक अपडेट किया गया",
+    "createSuccess": "स्टोर को सफलतापूर्वक बनाया गया",
+    "deleteSuccess": "स्टोर को सफलतापूर्वक हटाया गया"
+  },
+  "customer": {
+    "notFound": "ग्राहक नहीं मिला",
+    "updateSuccess": "ग्राहक सफलतापूर्वक अपडेट किया गया",
+    "createSuccess": "ग्राहक सफलतापूर्वक बनाया गया",
+    "deleteSuccess": "ग्राहक सफलतापूर्वक हटाया गया",
+    "updateProfileSuccess": "आपकी प्रोफ़ाइल सफलतापूर्वक अपडेट की गई"
+  },
+  "media": {
+    "createSuccess": "प्रोग्राम सफलतापूर्वक बनाया गया",
+    "selectFile": "कृपया एक फ़ाइल/छवि चुनें",
+    "updateSuccess": "मीडिया सफलतापूर्वक अपडेट किया गया",
+    "deleteSuccess": "मीडिया सफलतापूर्वक हटाया गया",
+    "invalidId": "अमान्य प्रोग्राम आईडी",
+    "fileUploadSuccess": "फ़ाइलें सफलतापूर्वक अपलोड्स निर्देशिका में अपलोड की गईं!!"
+  }
+}

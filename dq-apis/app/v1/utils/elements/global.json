@@ -1,0 +1,263 @@
+[
+  {
+    "id": "header1",
+    "name": "header",
+    "layout_hint": "logo-left, single navigation bar aligned to the right of the logo, last menu item styled as a call-to-action",
+    "content": {
+      "logo": "https://example.com/logo-image.jpg",
+      "promotional_text": "{{site_specific_promotional_text}}",
+      "navigation": [
+        {
+          "label": "{{page_label}}",
+          "link": "{{page_link}}"
+        }
+      ],
+      "contact_channels": [
+        {
+          "platform": "email",
+          "link": "mailto:hello@yourdomain.com"
+        },
+        {
+          "platform": "phone",
+          "link": "tel:+91-9893098930"
+        },
+        {
+          "platform": "whatsapp",
+          "link": "https://api.whatsapp.com/send/?phone={{phone}}&text&type=phone_number&app_absent=0"
+        }
+      ],
+      "social_links": [
+        {
+          "platform": "facebook",
+          "link": "https://facebook.com/{{facebook_handle}}"
+        },
+        {
+          "platform": "instagram",
+          "link": "https://instagram.com/{{instagram_handle}}"
+        },
+        {
+          "platform": "linkedin",
+          "link": "https://linkedin.com/in/{{linkedin_handle}}"
+        },
+        {
+          "platform": "twitter",
+          "link": "https://twitter.com/{{twitter_handle}}"
+        },
+        {
+          "platform": "youtube",
+          "link": "https://youtube.com/{{youtube_channel}}"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "header2",
+    "name": "header",
+    "layout_hint": "logo-center, dual navigation: one navigation section aligned to the left of the logo and the other to the right",
+    "content": {
+      "logo": "https://example.com/logo-image.jpg",
+      "promotional_text": "{{site_specific_promotional_text}}",
+      "navigation1": [
+        {
+          "label": "{{page_label}}",
+          "link": "{{page_link}}"
+        }
+      ],
+      "navigation2": [
+        {
+          "label": "{{page_label}}",
+          "link": "{{page_link}}"
+        }
+      ],
+      "contact_channels": [
+        {
+          "platform": "email",
+          "link": "mailto:hello@yourdomain.com"
+        },
+        {
+          "platform": "phone",
+          "link": "tel:+91-9893098930"
+        },
+        {
+          "platform": "whatsapp",
+          "link": "https://api.whatsapp.com/send/?phone={{phone}}&text&type=phone_number&app_absent=0"
+        }
+      ],
+      "social_links": [
+        {
+          "platform": "dribbble",
+          "link": "https://dribbble.com/{{dribbble_handle}}"
+        },
+        {
+          "platform": "behance",
+          "link": "https://behance.net/{{behance_handle}}"
+        },
+        {
+          "platform": "github",
+          "link": "https://github.com/{{github_handle}}"
+        },
+        {
+          "platform": "x",
+          "link": "https://x.com/{{x_handle}}"
+        },
+        {
+          "platform": "tiktok",
+          "link": "https://tiktok.com/@{{tiktok_handle}}"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "footer1",
+    "name": "footer",
+    "layout_hint": "minimal layout with logo, short about us, copyright, contact widget, and social follow widget",
+    "content": {
+      "logo": "https://example.com/logo-image.jpg",
+      "short_about_us": "{{Short description about the company/agency}}",
+      "copyright_text": "Copyright © 2025 {{site_name}}",
+      "contact_channels": [
+        {
+          "platform": "email",
+          "link": "mailto:hello@yourdomain.com"
+        },
+        {
+          "platform": "phone",
+          "link": "tel:+91-9893098930"
+        },
+        {
+          "platform": "whatsapp",
+          "link": "https://api.whatsapp.com/send/?phone={{phone}}&text&type=phone_number&app_absent=0"
+        }
+      ],
+      "social_links": [
+        {
+          "platform": "facebook",
+          "link": "https://facebook.com/{{facebook_handle}}"
+        },
+        {
+          "platform": "twitter",
+          "link": "https://twitter.com/{{twitter_handle}}"
+        },
+        {
+          "platform": "instagram",
+          "link": "https://instagram.com/{{instagram_handle}}"
+        },
+        {
+          "platform": "linkedin",
+          "link": "https://linkedin.com/{{linkedin_handle}}"
+        },
+        {
+          "platform": "youtube",
+          "link": "https://youtube.com/{{youtube_handle}}"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "footer2",
+    "name": "footer",
+    "layout_hint": "3-column layout with company links, services links, and contact/social/address section, with logo, about us and copyright",
+    "content": {
+      "logo": "https://example.com/logo-image.jpg",
+      "short_about_us": "{{Short description about the company/agency}}",
+      "copyright_text": "Copyright © 2025 {{site_name}}",
+      "navigation_company": [
+        {
+          "label": "About Us",
+          "link": "/about"
+        },
+        {
+          "label": "Careers",
+          "link": "/careers"
+        },
+        {
+          "label": "Blog",
+          "link": "/blog"
+        }
+      ],
+      "navigation_services": [
+        {
+          "label": "Web Development",
+          "link": "/services/web-development"
+        },
+        {
+          "label": "App Development",
+          "link": "/services/app-development"
+        },
+        {
+          "label": "UI/UX Design",
+          "link": "/services/ui-ux"
+        }
+      ],
+      "social_links": [
+        {
+          "platform": "facebook",
+          "link": "https://facebook.com/{{facebook_handle}}"
+        },
+        {
+          "platform": "twitter",
+          "link": "https://twitter.com/{{twitter_handle}}"
+        },
+        {
+          "platform": "instagram",
+          "link": "https://instagram.com/{{instagram_handle}}"
+        },
+        {
+          "platform": "linkedin",
+          "link": "https://linkedin.com/{{linkedin_handle}}"
+        },
+        {
+          "platform": "youtube",
+          "link": "https://youtube.com/{{youtube_handle}}"
+        }
+      ],
+      "business_address": "{{business_placeholder_address}}",
+      "contact_channels": [
+        {
+          "platform": "email",
+          "link": "mailto:hello@yourdomain.com"
+        },
+        {
+          "platform": "phone",
+          "link": "tel:+91-9893098930"
+        },
+        {
+          "platform": "whatsapp",
+          "link": "https://api.whatsapp.com/send/?phone={{phone}}&text&type=phone_number&app_absent=0"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  }
+]

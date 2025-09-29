@@ -1,0 +1,271 @@
+[
+  {
+    "id": "hero1",
+    "name": "hero",
+    "content": {
+      "title": "{{hero_title}}",
+      "description": "{{hero_description}}",
+      "media": {
+        "type": "{{it_can_be_video_or_image}}",
+        "file_path": "{{media_url}}"
+      },
+      "cta": {
+        "label": "{{call_to_action_label}}",
+        "link": "{{call_to_action_link}}"
+      }
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "hero2",
+    "name": "hero",
+    "content": {
+      "title": "{{hero_title}}",
+      "media": {
+        "type": "{{it_can_be_video_or_image}}",
+        "file_path": "{{media_url}}"
+      },
+      "cta": {
+        "label": "{{call_to_action_label}}",
+        "link": "{{call_to_action_link}}"
+      }
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "cta1",
+    "name": "cta",
+    "content": {
+      "title": "{{title}}",
+      "description": "{{description}}",
+      "media": {
+        "type": "{{it_can_be_video_or_image}}",
+        "file_path": "{{media_url}}",
+        "placement": "{{it_can_be_left_or_right}}"
+      },
+      "cta": {
+        "label": "{{call_to_action_label}}",
+        "link": "{{call_to_action_link}}"
+      }
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "features1",
+    "name": "featured_box",
+    "items": [
+      {
+        "icon": "{{icon_or_image_url}}",
+        "title": "{{title}}",
+        "description": "{{description}}",
+        "cta": {
+          "label": "{{call_to_action_label}}",
+          "link": "{{call_to_action_link}}"
+        }
+      },
+      {
+        "icon": "{{icon_or_image_url}}",
+        "title": "{{title}}",
+        "description": "{{description}}",
+        "cta": {
+          "label": "{{call_to_action_label}}",
+          "link": "{{call_to_action_link}}"
+        }
+      }
+    ],
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "content1",
+    "name": "content_box",
+    "html": "<p>This will be free-hand HTML</p>",
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "about_us1",
+    "name": "about_us",
+    "content": {
+      "title": "{{title}}",
+      "description": "{{description}}",
+      "media": {
+        "file_path": "{{media_url}}"
+      }
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "team1",
+    "name": "team",
+    "content": {
+      "title": "{{title}}",
+      "description": "{{description}}",
+      "cta": {
+        "label": "{{call_to_action_label}}",
+        "link": "{{call_to_action_link}}"
+      },
+      "items": [
+        {
+          "name": "{{team_member_name}}",
+          "designation": "{{team_member_designation}}",
+          "media": {
+            "file_path": "{{media_url}}"
+          },
+          "cta": {
+            "label": "{{call_to_action_label}}",
+            "link": "{{call_to_action_link}}"
+          }
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "contact_us1",
+    "name": "contact_us",
+    "content": {
+      "title": "{{title}}",
+      "description": "{{description}}",
+      "email": "{{contact_us_email}}",
+      "message": "{{agency_message_to_encourage_user_to_fill_contact_form}}"
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "testimonial_box1",
+    "name": "testimonial_box",
+    "content": {
+      "average_rating": "{{average_review_out_of_5}}",
+      "total_reviews": "{{reviews_count}}",
+      "items": [
+        {
+          "quote": "{{testimonial_content}}",
+          "author_name": "{{provided_by_person}}",
+          "author_designation": "{{provided_by_person_desgination}}"
+        },
+        {
+          "quote": "{{testimonial_content}}",
+          "author_name": "{{provided_by_person}}",
+          "author_designation": "{{provided_by_person_desgination}}"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "recent_blogs1",
+    "name": "recent_blogs",
+    "content": {
+      "title": "{{section_title}}",
+      "description": "{{section_description}}",
+      "items": [
+        {
+          "title": "{{article_title}}",
+          "description": "{{article_short_description}}",
+          "published_date": "{{published_date}}"
+        },
+        {
+          "title": "{{article_title}}",
+          "description": "{{article_short_description}}",
+          "published_date": "{{published_date}}"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  },
+  {
+    "id": "frequently_asked_questions1",
+    "name": "frequently_asked_questions",
+    "content": {
+      "title": "{{section_title}}",
+      "description": "{{section_description}}",
+      "items": [
+        {
+          "question": "{{faq_title}}",
+          "answer": "{{faq_description}}"
+        },
+        {
+          "question": "{{faq_title}}",
+          "answer": "{{faq_description}}"
+        }
+      ]
+    },
+    "styles": {
+      "background_color": "#ff6600"
+    },
+    "visibility": {
+      "mobile": true,
+      "tablet": true,
+      "desktop": true
+    }
+  }
+]

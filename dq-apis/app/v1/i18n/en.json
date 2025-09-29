@@ -1,0 +1,82 @@
+{
+  "auth": {
+    "successMessage": "Logged in successfully",
+    "invalidLink": "The verification link is either expired or invalid",
+    "verificationSuccess": "Congratulations, Your account has been successfully verified. We're excited to have you on board",
+    "resendVerificationLink": "A new verification email has been successfully sent to your email. Please check your inbox to verify your account",
+    "passwordRecoveryLink": "Password reset link has been sent to your email. Please check your inbox and spam folder to proceed",
+    "passwordChangeSuccessful": "Your password has been successfully updated. Please use your new password to login",
+    "passwordRecoveryInvalidLink": "The password reset link is invalid or has expired",
+    "incorrectCredentials": "The email or password is incorrect. Please ensure you enter the correct credentials",
+    "verifyAccount": "Your account is not verified. Please check your email for the verification link",
+    "alreadyVerifyAccount": "Your account has already been verified. Please proceed to login",
+    "accountSuspended": "Your account has been suspended or in-active. Please contact support for further assistance",
+    "unauthorizedAccess": "Unauthorized access",
+    "internalServerError": "Internal server error",
+    "routeNotFound": "Oops, looks like there is no route on the website",
+    "tokenExpired": "Token is expired or invalid",
+    "invalidCurrentPassword": "The current password you entered is incorrect. Please try again",
+    "invalidToken": "Invalid token",
+    "deleteProfile":"Profile and associated data deleted successfully"
+
+  },
+  "user": {
+    "notFound": "User not found",
+    "updateSuccess": "User successfully updated",
+    "createSuccess": "Your account is successfully created and we've sent you a account verification link to your email. Please check your inbox to verify your account",
+    "deleteSuccess": "User successfully deleted",
+    "updateProfileSuccess": "Your profile changes have been saved successfully"
+  },
+  "project": {
+    "notFound": "Project not found",
+    "updateSuccess": "Project successfully updated",
+    "createSuccess": "We've created your project — now let's bring your website to life with a little AI magic",
+    "deleteSuccess": "Project successfully deleted",
+    "securityCodeRequired": "Security credentials not valid",
+    "website":{
+      "notFound": "Website not found",
+      "updateSuccess": "Website successfully updated",
+      "createSuccess": "We've created your project — now let's bring your website to life with a little AI magic",
+      "deleteSuccess": "Website successfully deleted"
+    }
+  },
+  "client": {
+    "notFound": "Client not found",
+    "updateSuccess": "Client successfully updated",
+    "createSuccess": "Client successfully created",
+    "deleteSuccess": "Client successfully deleted"
+  },
+  "page": {
+    "notFound": "Page not found",
+    "updateSuccess": "Page successfully updated",
+    "createSuccess": "Page successfully created",
+    "deleteSuccess": "Page successfully deleted",
+    "blocks":{
+      "notFound": "Page blocks not found",
+      "updateSuccess": "Page blocks successfully updated",
+      "createSuccess": "Page blocks successfully created",
+      "deleteSuccess": "Page blocks successfully deleted"
+    },
+    "global":{
+      "notFound": "Global blocks not found",
+      "updateSuccess": "Global blocks successfully updated",
+      "createSuccess": "Global blocks successfully created",
+      "deleteSuccess": "Global blocks successfully deleted"
+    }
+  },
+  "category": {
+    "notFound": "Category not found",
+    "updateSuccess": "Category successfully updated",
+    "createSuccess": "Category successfully created",
+    "deleteSuccess": "Category successfully deleted"
+  },
+  "media": {
+    "createSuccess": "Program successfully created",
+    "selectFile": "Please select a file/image",
+    "updateSuccess": "Media successfully updated",
+    "deleteSuccess": "Media successfully deleted",
+    "invalidId": "Invalid program id",
+    "fileUploadSuccess": "Files uploaded successfully in uploads Directory!!"
+  }
+
+}

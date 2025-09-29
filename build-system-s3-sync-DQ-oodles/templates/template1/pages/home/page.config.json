@@ -1,0 +1,484 @@
+{
+  "name": "home",
+  "path": "/",
+  "description": "Sweet Treats home page with about section",
+  "page_components": [
+    {
+      "component_name": "Navbar",
+      "order_index": 0,
+      "ai_instructions": {
+        "content_guidelines": {
+          "logo": "Brand name or logo text for the navigation bar",
+          "navItems": "Main navigation menu items linking to page sections",
+          "ctaButton": "Primary call-to-action button in the navigation"
+        },
+        "examples": {
+          "logo": "Sweet Treats",
+          "navItems": [
+            { "value": "Home", "href": "#home" },
+            { "value": "About", "href": "#about" },
+            { "value": "Products", "href": "#products" },
+            { "value": "Contact", "href": "#contact" }
+          ],
+          "ctaButton": "Order Now"
+        }
+      },
+      "default_data": {
+        "logo": {
+          "value": "🍭 Sweet Treats",
+          "style": {}
+        },
+        "menuItems": [
+          { "value": "Home", "href": "#home", "style": {} },
+          { "value": "About", "href": "#about", "style": {} },
+          { "value": "Products", "href": "#projects", "style": {} },
+          { "value": "Reviews", "href": "#testimonials", "style": {} },
+          { "value": "Contact", "href": "#footer", "style": {} }
+        ],
+        "ctaButton": {
+          "value": "Order Now",
+          "href": "#projects",
+          "style": {}
+        },
+        "background": {
+          "value": "rgba(255, 255, 255, 0.95)",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "navigation_section"
+      }
+    },
+    {
+      "component_name": "Hero",
+      "order_index": 1,
+      "ai_instructions": {
+        "content_guidelines": {
+          "title": "Main attention-grabbing title for the hero section",
+          "subtitle": "Supporting subtitle that explains the value proposition",
+          "ctaButtons": "Call-to-action buttons with text and action configuration",
+          "backgroundImage": "High-quality hero background image that represents the business"
+        },
+        "examples": {
+          "title": "Sweet Dreams Come True",
+          "subtitle": "Discover our magical collection of handcrafted candies, chocolates, and treats that bring joy to every moment.",
+          "ctaButtons": [
+            { 
+              "value": "Primary Button Text",
+              "style": {}
+            },
+            { 
+              "value": "Secondary Button Text",
+              "style": {}
+            }
+          ],
+          "backgroundImage": "https://images.unsplash.com/photo-1550503491-99e23d615de8?w=1200&q=80"
+        }
+      },
+      "default_data": {
+        "title": {
+          "value": "Sweet Dreams Come True",
+          "style": {}
+        },
+        "subtitle": {
+          "value": "Discover our magical collection of handcrafted candies, chocolates, and treats that bring joy to every moment.",
+          "style": {}
+        },
+        "buttons": [
+          { 
+            "text": {"value": "Shop Now", "style": {}},
+            "icon": {"value": "->", "style": {}},
+            "style": "primary",
+            "action": {
+              "type": "scroll_to_component",
+              "name": "Shop Now Action",
+              "target": "projects",
+              "options": {
+                "smooth": true,
+                "offset": -80
+              }
+            }
+          }
+        ],
+        "backgroundImage": {
+          "value": "https://images.unsplash.com/photo-1550503491-99e23d615de8?w=1200&q=80",
+          "alt": { "value": "Colorful candy background", "style": {} },
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#ffffff",
+          "style": {}
+        },
+        "overlayGradient": {
+          "value": "linear-gradient(to bottom right, #fdf2f8, #faf5ff)",
+          "style": {}
+        },
+        "scrollIndicator": {
+          "value": "↓",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "hero_section"
+      }
+    },
+    {
+      "component_name": "About",
+      "order_index": 2,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Main title for the about section",
+          "description": "Detailed description about the business story and values",
+          "features": "Key features or benefits that highlight what makes the business special",
+          "image": "High-quality image that represents the business or product"
+        },
+        "examples": {
+          "sectionTitle": "About Sweet Treats",
+          "description": "For over 20 years, we've been crafting the finest handmade candies using traditional recipes passed down through generations.",
+          "features": [
+            {
+              "icon": {
+                "value": "fa-hammer",
+                "type": "fontawesome",
+                "library": "fas"
+              },
+              "title": "Handcrafted",
+              "description": "Every candy is carefully made by hand using traditional methods"
+            },
+            {
+              "icon": {
+                "value": "fa-leaf",
+                "type": "fontawesome", 
+                "library": "fas"
+              },
+              "title": "Natural Ingredients",
+              "description": "We use only the finest natural ingredients with no artificial preservatives"
+            },
+            {
+              "icon": {
+                "value": "fa-heart",
+                "type": "fontawesome",
+                "library": "fas"
+              },
+              "title": "Made with Love", 
+              "description": "Each sweet treat is made with passion and attention to detail"
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "About Sweet Treats",
+          "style": {}
+        },
+        "description": {
+          "value": "For over 20 years, we've been crafting the finest handmade candies using traditional recipes passed down through generations. Every piece is made with love, care, and the finest ingredients.",
+          "style": {}
+        },
+        "features": [
+          {
+            "icon": { 
+              "value": "fa-hammer", 
+              "style": {},
+              "type": "fontawesome",
+              "library": "fas"
+            },
+            "title": { "value": "Handcrafted", "style": {} },
+            "description": { "value": "Every candy is carefully made by hand using traditional methods", "style": {} }
+          },
+          {
+            "icon": { 
+              "value": "fa-leaf", 
+              "style": {},
+              "type": "fontawesome",
+              "library": "fas"
+            },
+            "title": { "value": "Natural Ingredients", "style": {} },
+            "description": { "value": "We use only the finest natural ingredients with no artificial preservatives", "style": {} }
+          },
+          {
+            "icon": { 
+              "value": "fa-heart", 
+              "style": {},
+              "type": "fontawesome",
+              "library": "fas"
+            },
+            "title": { "value": "Made with Love", "style": {} },
+            "description": { "value": "Each sweet treat is made with passion and attention to detail", "style": {} }
+          }
+        ],
+        "image": {
+          "value": "https://images.unsplash.com/photo-1486427944299-d1955d23e34d?w=800&q=80",
+          "alt": { "value": "Candy making process", "style": {} },
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "linear-gradient(to bottom right, #fdf2f8, #faf5ff)",
+          "style": {}
+        },
+        "fontAwesome": {
+          "enabled": { "value": true, "style": {} },
+          "version": { "value": "6.0.0", "style": {} },
+          "libraries": { "value": ["fas", "far", "fab"], "style": {} }
+        }
+      },
+      "default_properties": {
+        "component_category": "about_section"
+      }
+    },
+    {
+      "component_name": "Projects",
+      "order_index": 3,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Main heading for the products/projects section",
+          "subtitle": "Supporting description explaining the product range",
+          "products": "Array of product items with images, descriptions, prices, and categories"
+        },
+        "examples": {
+          "sectionTitle": "Our Sweet Creations",
+          "subtitle": "Discover our delicious range of handcrafted candies and treats",
+          "products": [
+            {
+              "title": "Artisan Chocolates",
+              "description": "Premium handcrafted chocolates with unique flavors",
+              "price": "$24.99",
+              "category": "Chocolates"
+            },
+            {
+              "title": "Rainbow Lollipops", 
+              "description": "Colorful swirl lollipops that taste amazing",
+              "price": "$12.99",
+              "category": "Lollipops"
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "Our Sweet Creations",
+          "style": {}
+        },
+        "subtitle": {
+          "value": "Discover our delicious range of handcrafted candies and treats",
+          "style": {}
+        },
+        "products": [
+          {
+            "title": { "value": "Artisan Chocolates", "style": {} },
+            "description": { "value": "Premium handcrafted chocolates with unique flavors and beautiful designs", "style": {} },
+            "image": { 
+              "value": "https://images.unsplash.com/photo-1511381939415-e44015466834?w=600&q=80", 
+              "alt": { "value": "Artisan chocolates", "style": {} },
+              "style": {} 
+            },
+            "price": { "value": "$24.99", "style": {} },
+            "category": { "value": "Chocolates", "style": {} }
+          },
+          {
+            "title": { "value": "Rainbow Lollipops", "style": {} },
+            "description": { "value": "Colorful swirl lollipops that taste as amazing as they look", "style": {} },
+            "image": { 
+              "value": "https://images.unsplash.com/photo-1551024506-0bccd828d307?w=600&q=80", 
+              "alt": { "value": "Rainbow lollipops", "style": {} },
+              "style": {} 
+            },
+            "price": { "value": "$12.99", "style": {} },
+            "category": { "value": "Lollipops", "style": {} }
+          },
+          {
+            "title": { "value": "Gourmet Gummies", "style": {} },
+            "description": { "value": "Soft, chewy gummies in exotic flavors made with real fruit juice", "style": {} },
+            "image": { 
+              "value": "https://images.unsplash.com/photo-1582058091505-f87a2e55a40f?w=600&q=80", 
+              "alt": { "value": "Gourmet gummies", "style": {} },
+              "style": {} 
+            },
+            "price": { "value": "$18.99", "style": {} },
+            "category": { "value": "Gummies", "style": {} }
+          },
+          {
+            "title": { "value": "Candy Canes", "style": {} },
+            "description": { "value": "Classic peppermint candy canes perfect for holidays and special occasions", "style": {} },
+            "image": { 
+              "value": "https://images.unsplash.com/photo-1544717302-de2939b7ef71?w=600&q=80", 
+              "alt": { "value": "Candy canes", "style": {} },
+              "style": {} 
+            },
+            "price": { "value": "$8.99", "style": {} },
+            "category": { "value": "Seasonal", "style": {} }
+          }
+        ],
+        "sectionBackground": {
+          "value": "#ffffff",
+          "style": {}
+        },
+        "addToCartText": {
+          "value": "Add to Cart",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "products_section"
+      }
+    },
+    {
+      "component_name": "Testimonials",
+      "order_index": 4,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Main heading for the testimonials section",
+          "subtitle": "Supporting description encouraging trust and credibility",
+          "testimonials": "Array of customer testimonials with names, roles, content, ratings, and avatars"
+        },
+        "examples": {
+          "sectionTitle": "What Our Sweet Customers Say",
+          "subtitle": "Don't just take our word for it - hear from our happy customers!",
+          "testimonials": [
+            {
+              "name": "Emma Johnson",
+              "role": "Sweet Tooth Enthusiast", 
+              "content": "The chocolates are absolutely divine! The quality and craftsmanship are unmatched.",
+              "rating": 5
+            },
+            {
+              "name": "Michael Chen",
+              "role": "Event Planner",
+              "content": "I've been using Sweet Treats for all my events. Always a hit with guests!",
+              "rating": 5
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "What Our Sweet Customers Say",
+          "style": {}
+        },
+        "subtitle": {
+          "value": "Don't just take our word for it - hear from our happy customers!",
+          "style": {}
+        },
+        "testimonials": [
+          {
+            "name": { "value": "Emma Johnson", "style": {} },
+            "role": { "value": "Sweet Tooth Enthusiast", "style": {} },
+            "content": { "value": "The chocolates from Sweet Treats are absolutely divine! The quality and craftsmanship are unmatched. I order them for every special occasion.", "style": {} },
+            "rating": { "value": 5, "style": {} },
+            "avatar": { 
+              "value": "https://images.unsplash.com/photo-1494790108755-2616ca9b5dfe3?w=150&h=150&fit=crop&crop=face", 
+              "alt": { "value": "Emma Johnson", "style": {} },
+              "style": {} 
+            }
+          },
+          {
+            "name": { "value": "Michael Chen", "style": {} },
+            "role": { "value": "Event Planner", "style": {} },
+            "content": { "value": "I've been using Sweet Treats for all my events for over 3 years. Their custom candy displays are always a hit with guests and the taste is incredible!", "style": {} },
+            "rating": { "value": 5, "style": {} },
+            "avatar": { 
+              "value": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face", 
+              "alt": { "value": "Michael Chen", "style": {} },
+              "style": {} 
+            }
+          }
+        ],
+        "sectionBackground": {
+          "value": "linear-gradient(to bottom right, #fdf2f8, #faf5ff)",
+          "style": {}
+        },
+        "decorativeEmojis": {
+          "value": "🍬🍭🧁🍫🍰",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "testimonials_section"
+      }
+    },
+    {
+      "component_name": "Footer",
+      "order_index": 5,
+      "ai_instructions": {
+        "content_guidelines": {
+          "companyName": "Company name for branding",
+          "description": "Company description and tagline",
+          "contactInfo": "Business contact details including address, phone, and email",
+          "quickLinks": "Navigation links to important pages",
+          "socialLinks": "Social media platform links with icons",
+          "newsletter": "Email subscription section with call-to-action",
+          "copyright": "Copyright notice and additional footer text"
+        },
+        "examples": {
+          "companyName": "Sweet Treats",
+          "description": "Crafting sweet memories since 2003. Premium handmade candies and chocolates for every occasion.",
+          "contactInfo": {
+            "address": "123 Sugar Lane, Candy City, CC 12345",
+            "phone": "(555) 123-CANDY",
+            "email": "hello@sweettreats.com"
+          },
+          "quickLinks": [
+            { "value": "About Us", "href": "#about" },
+            { "value": "Our Products", "href": "#products" },
+            { "value": "Contact", "href": "#contact" }
+          ],
+          "socialLinks": [
+            { "platform": "Facebook", "icon": "📘", "href": "#" },
+            { "platform": "Instagram", "icon": "📷", "href": "#" }
+          ]
+        }
+      },
+      "default_data": {
+        "companyName": { "value": "Sweet Treats", "style": {} },
+        "description": { "value": "Crafting sweet memories since 2003. Premium handmade candies and chocolates for every occasion.", "style": {} },
+        "companyInfo": {
+          "name": { "value": "Sweet Treats", "style": {} },
+          "description": { "value": "Crafting sweet memories since 2003. Premium handmade candies and chocolates for every occasion.", "style": {} },
+          "logo": { "value": "🍭", "style": {} }
+        },
+        "contactInfo": {
+          "address": { "value": "123 Sugar Lane, Candy City, CC 12345", "style": {} },
+          "phone": { "value": "(555) 123-CANDY", "style": {} },
+          "email": { "value": "hello@sweettreats.com", "style": {} }
+        },
+        "quickLinks": [
+          { "value": "About Us", "href": "#about", "style": {} },
+          { "value": "Our Products", "href": "#projects", "style": {} },
+          { "value": "Reviews", "href": "#testimonials", "style": {} },
+          { "value": "Contact", "href": "#contact", "style": {} }
+        ],
+        "socialLinks": [
+          { "platform": "Facebook", "icon": "📘", "href": "#", "style": {} },
+          { "platform": "Instagram", "icon": "📷", "href": "#", "style": {} },
+          { "platform": "Twitter", "icon": "🐦", "href": "#", "style": {} },
+          { "platform": "TikTok", "icon": "🎵", "href": "#", "style": {} }
+        ],
+        "newsletter": {
+          "title": { "value": "Sweet Newsletter", "style": {} },
+          "description": { "value": "Get the latest candy news and exclusive offers!", "style": {} },
+          "placeholder": { "value": "Enter your email", "style": {} },
+          "buttonText": { "value": "Subscribe", "style": {} }
+        },
+        "copyright": {
+          "value": "© 2024 Sweet Treats. All rights reserved. Made with ❤️ and lots of sugar!",
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#1f2937",
+          "style": {}
+        },
+        "quickLinksTitle": {
+          "value": "Quick Links",
+          "style": {}
+        },
+        "decorativeCandy": {
+          "value": "🍭🍬🧁",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "footer_section"
+      }
+    }
+  ]
+}

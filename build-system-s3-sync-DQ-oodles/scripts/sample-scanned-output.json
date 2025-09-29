@@ -1,0 +1,351 @@
+{
+  "templates": [
+    {
+      "name": "template1",
+      "path": "build-system/templates/template1",
+      "category_id": null
+    }
+  ],
+  "pages": [
+    {
+      "template_name": "template1",
+      "name": "home",
+      "path": "template1/home",
+      "jsx_files": [
+        {
+          "filename": "Hero.jsx",
+          "componentName": "Hero"
+        },
+        {
+          "filename": "Services.jsx",
+          "componentName": "Services"
+        }
+      ],
+      "page_components": ["Hero", "Services"]
+    },
+    {
+      "template_name": "template1",
+      "name": "global",
+      "path": "template1/global",
+      "jsx_files": [
+        {
+          "filename": "Footer.jsx",
+          "componentName": "Footer"
+        }
+      ],
+      "page_components": ["Footer"]
+    }
+  ],
+  "components": [
+    {
+      "name": "Hero",
+      "template_name": "template1",
+      "page_name": "home",
+      "instructions": {
+        "component_type": "Hero",
+        "page_context": "home",
+        "description": "Hero component for home page",
+        "editable_props": ["title", "subtitle", "image", "cta", "secondaryCta"],
+        "usage_context": "This component is used in the home section and accepts props: title, subtitle, image, cta, secondaryCta",
+        "ai_hints": {
+          "customizable_elements": ["title", "subtitle", "image", "cta", "secondaryCta"],
+          "content_type": "hero_section",
+          "layout_type": "full_width"
+        }
+      },
+      "data_schema": {
+        "title": {
+          "type": "string",
+          "default": "Transform Your Vision Into Reality",
+          "required": false
+        },
+        "subtitle": {
+          "type": "string",
+          "default": "Cutting-edge solutions for modern businesses",
+          "required": false
+        },
+        "image": {
+          "type": "string",
+          "default": "https://example.com/hero-image.jpg",
+          "required": false
+        },
+        "cta": {
+          "type": "string",
+          "default": "Get Started Today",
+          "required": false
+        },
+        "secondaryCta": {
+          "type": "string",
+          "default": "Learn More",
+          "required": false
+        }
+      },
+      "properties_schema": {
+        "elements": {
+          "title": {
+            "content": "Transform Your Vision Into Reality",
+            "styling": {
+              "fontSize": "text-5xl md:text-7xl",
+              "fontWeight": "font-extrabold",
+              "color": "text-white",
+              "textAlign": "text-center",
+              "lineHeight": "leading-tight",
+              "letterSpacing": "tracking-normal"
+            }
+          },
+          "subtitle": {
+            "content": "Cutting-edge solutions for modern businesses",
+            "styling": {
+              "fontSize": "text-lg md:text-xl",
+              "fontWeight": "font-normal",
+              "color": "text-gray-200",
+              "textAlign": "text-center",
+              "lineHeight": "leading-relaxed",
+              "letterSpacing": "tracking-normal"
+            }
+          },
+          "image": {
+            "src": "https://example.com/hero-image.jpg",
+            "alt": "image image",
+            "styling": {
+              "width": "w-full max-w-4xl",
+              "height": "h-auto",
+              "objectFit": "object-cover",
+              "borderRadius": "rounded-2xl",
+              "border": "border-0",
+              "shadow": "shadow-2xl"
+            }
+          },
+          "cta": {
+            "content": "Get Started Today",
+            "styling": {
+              "fontSize": "text-base",
+              "fontWeight": "font-semibold",
+              "color": "text-white",
+              "textAlign": "text-center",
+              "lineHeight": "leading-normal",
+              "letterSpacing": "tracking-normal"
+            }
+          },
+          "secondaryCta": {
+            "content": "Learn More",
+            "styling": {
+              "fontSize": "text-base",
+              "fontWeight": "font-semibold",
+              "color": "text-white",
+              "textAlign": "text-center",
+              "lineHeight": "leading-normal",
+              "letterSpacing": "tracking-normal"
+            }
+          }
+        },
+        "component": {
+          "layout": {
+            "flip": false,
+            "reverse": false,
+            "alignment": "center",
+            "direction": "column",
+            "justify": "center",
+            "items": "center"
+          },
+          "background": {
+            "type": "gradient",
+            "value": "bg-gradient-to-br from-indigo-900 via-purple-900 to-pink-800",
+            "opacity": 100,
+            "overlay": true
+          },
+          "spacing": {
+            "padding": "px-6 py-20",
+            "margin": "m-0",
+            "maxWidth": "max-w-6xl",
+            "container": true
+          },
+          "effects": {
+            "animation": "fade-in",
+            "shadow": "shadow-2xl",
+            "border": "border-0",
+            "borderRadius": "rounded-none"
+          }
+        }
+      }
+    },
+    {
+      "name": "Services",
+      "template_name": "template1",
+      "page_name": "home",
+      "instructions": {
+        "component_type": "Services",
+        "page_context": "home",
+        "description": "Services component for home page",
+        "editable_props": ["title", "services"],
+        "usage_context": "This component is used in the home section and displays services",
+        "ai_hints": {
+          "customizable_elements": ["title", "services"],
+          "content_type": "services_section",
+          "layout_type": "container"
+        }
+      },
+      "data_schema": {
+        "title": {
+          "type": "string",
+          "default": "Our Services",
+          "required": false
+        },
+        "services": {
+          "type": "array",
+          "default": [],
+          "required": false
+        }
+      },
+      "properties_schema": {
+        "elements": {
+          "title": {
+            "content": "Our Services",
+            "styling": {
+              "fontSize": "text-3xl md:text-4xl",
+              "fontWeight": "font-extrabold",
+              "color": "text-gray-900",
+              "textAlign": "text-center",
+              "lineHeight": "leading-tight",
+              "letterSpacing": "tracking-normal"
+            }
+          },
+          "services": {
+            "items": [],
+            "styling": {
+              "layout": "grid",
+              "gridCols": "grid-cols-1 md:grid-cols-2 lg:grid-cols-3",
+              "gap": "gap-6",
+              "padding": "p-4"
+            }
+          }
+        },
+        "component": {
+          "layout": {
+            "flip": false,
+            "reverse": false,
+            "alignment": "center",
+            "direction": "column",
+            "justify": "center",
+            "items": "center"
+          },
+          "background": {
+            "type": "solid",
+            "value": "bg-white",
+            "opacity": 100,
+            "overlay": false
+          },
+          "spacing": {
+            "padding": "px-6 py-16",
+            "margin": "m-0",
+            "maxWidth": "max-w-6xl",
+            "container": true
+          },
+          "effects": {
+            "animation": "none",
+            "shadow": "shadow-none",
+            "border": "border-0",
+            "borderRadius": "rounded-none"
+          }
+        }
+      }
+    },
+    {
+      "name": "Footer",
+      "template_name": "template1",
+      "page_name": "global",
+      "instructions": {
+        "component_type": "Footer",
+        "page_context": "global",
+        "description": "Footer component for global page",
+        "editable_props": ["companyName", "year", "links"],
+        "usage_context": "This component is used in the global section and accepts props: companyName, year, links",
+        "ai_hints": {
+          "customizable_elements": ["companyName", "year", "links"],
+          "content_type": "footer_section",
+          "layout_type": "full_width"
+        }
+      },
+      "data_schema": {
+        "companyName": {
+          "type": "string",
+          "default": "Your Company",
+          "required": false
+        },
+        "year": {
+          "type": "number",
+          "default": 2024,
+          "required": false
+        },
+        "links": {
+          "type": "array",
+          "default": [],
+          "required": false
+        }
+      },
+      "properties_schema": {
+        "elements": {
+          "companyName": {
+            "content": "Your Company",
+            "styling": {
+              "fontSize": "text-2xl",
+              "fontWeight": "font-bold",
+              "color": "text-white",
+              "textAlign": "text-left",
+              "lineHeight": "leading-normal",
+              "letterSpacing": "tracking-normal"
+            }
+          },
+          "year": {
+            "content": 2024,
+            "styling": {
+              "fontSize": "text-base",
+              "fontWeight": "font-normal",
+              "color": "text-gray-400",
+              "textAlign": "text-center",
+              "lineHeight": "leading-normal",
+              "letterSpacing": "tracking-normal"
+            }
+          },
+          "links": {
+            "items": [],
+            "styling": {
+              "layout": "grid",
+              "gridCols": "grid-cols-1 md:grid-cols-2 lg:grid-cols-3",
+              "gap": "gap-6",
+              "padding": "p-4"
+            }
+          }
+        },
+        "component": {
+          "layout": {
+            "flip": false,
+            "reverse": false,
+            "alignment": "center",
+            "direction": "column",
+            "justify": "center",
+            "items": "center"
+          },
+          "background": {
+            "type": "solid",
+            "value": "bg-gray-900",
+            "opacity": 100,
+            "overlay": false
+          },
+          "spacing": {
+            "padding": "px-6 py-12",
+            "margin": "m-0",
+            "maxWidth": "max-w-6xl",
+            "container": true
+          },
+          "effects": {
+            "animation": "none",
+            "shadow": "shadow-none",
+            "border": "border-0",
+            "borderRadius": "rounded-none"
+          }
+        }
+      }
+    }
+  ]
+}

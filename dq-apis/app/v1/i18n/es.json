@@ -1,0 +1,36 @@
+{
+  "auth": {
+    "successMessage": "Inicio de sesión exitoso",
+    "accountBlocked": "Su cuenta está bloqueada por el administrador. Por favor, contacte al administrador",
+    "unauthorizedAccess": "¡Acceso no autorizado!",
+    "userNotFound": "Usuario no encontrado",
+    "internalServerError": "Error interno del servidor",
+    "invalidCode": "Código no válido. Asegúrese de utilizar el código que se envió a su correo electrónico",
+    "otpSend": "Se ha enviado el código de verificación de inicio de sesión a su correo electrónico",
+    "invalidEmail": "Dirección de correo electrónico no válida. Por favor, verifique e intente nuevamente",
+    "invalidEmailAndPassword": "Correo electrónico y contraseña no válidos",
+    "accountDeactivated": "Su cuenta está desactivada. Por favor, contacte al administrador",
+    "incorrectCredentials": "La combinación de contraseña y correo electrónico no es válida",
+    "recoveryCodeSent": "Hemos enviado el código de recuperación al correo electrónico en",
+    "passwordResetSuccess": "Ha restablecido su contraseña con éxito",
+    "verificationLinkUsed": "Este enlace de verificación ya ha sido utilizado",
+    "confirmPasswordMismatch": "La confirmación de la contraseña no coincide",
+    "routeNotFound": "Oops, parece que no hay una ruta en el sitio web",
+    "tokenExpired": "Su token ha caducado. Por favor, inicie sesión nuevamente."
+  },
+  "client": {
+    "notFound": "Cliente no encontrado",
+    "updateSuccess": "Cliente actualizado exitosamente",
+    "createSuccess": "Cliente creado exitosamente",
+    "deleteSuccess": "Cliente eliminado exitosamente",
+    "updateProfileSuccess": "Su perfil se actualizó exitosamente"
+  },
+  "media": {
+    "createSuccess": "Programa creado exitosamente",
+    "selectFile": "Por favor, seleccione un archivo/imagen",
+    "updateSuccess": "Medios actualizados exitosamente",
+    "deleteSuccess": "Medios eliminados exitosamente",
+    "invalidId": "Id de programa no válido",
+    "fileUploadSuccess": "Archivos subidos exitosamente en el directorio de cargas"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Testimonials",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "titleEnd": "object",
+    "allTestimonialButton": "object",
+    "testimonials": "array",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Testimonials/Testimonials.bundle.js",
+      "css": "external/template2/components/Testimonials/Testimonials.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Testimonials/Testimonials.standalone.bundle.js",
+      "css": "standalone/template2/components/Testimonials/Testimonials.standalone.css"
+    }
+  }
+}

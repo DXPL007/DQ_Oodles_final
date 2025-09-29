@@ -1,0 +1,30 @@
+{
+  "name": "About",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "description": "object",
+    "experienceYears": "object",
+    "experienceText": "object",
+    "experienceSubtext": "object",
+    "moreAboutButton": "object",
+    "profileName": "object",
+    "profileTitle": "object",
+    "features": "array",
+    "profileImage": "object",
+    "image": "object",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/About/About.bundle.js",
+      "css": "external/template2/components/About/About.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/About/About.standalone.bundle.js",
+      "css": "standalone/template2/components/About/About.standalone.css"
+    }
+  }
+}

@@ -1,0 +1,1009 @@
+{
+  "name": "home",
+  "path": "/",
+  "description": "Modern Business home page with key facts, why choose us, and latest blog sections",
+  "page_components": [
+    {
+      "component_name": "Navbar",
+      "order_index": 0,
+      "ai_instructions": {
+        "content_guidelines": {
+          "logo": "Brand name or logo text for the navigation bar",
+          "navItems": "Main navigation menu items linking to page sections",
+          "ctaButton": "Primary call-to-action button in the navigation"
+        },
+        "examples": {
+          "logo": "Digital Agency",
+          "navItems": [
+            {
+              "value": "Home",
+              "href": "#home"
+            },
+            {
+              "value": "About",
+              "href": "#about"
+            },
+            {
+              "value": "Services",
+              "href": "#services"
+            },
+            {
+              "value": "Contact",
+              "href": "#contact"
+            }
+          ],
+          "ctaButton": "Get Started"
+        }
+      },
+      "default_data": {
+        "logo": {
+          "value": "Digital Agency",
+          "style": {}
+        },
+        "menuItems": [
+          {
+            "value": "Home",
+            "href": "#home",
+            "style": {}
+          },
+          {
+            "value": "About",
+            "href": "#about",
+            "style": {}
+          },
+          {
+            "value": "Services",
+            "href": "#services",
+            "style": {}
+          },
+          {
+            "value": "Blog",
+            "href": "#latest-blog",
+            "style": {}
+          },
+          {
+            "value": "Contact",
+            "href": "#footer",
+            "style": {}
+          }
+        ],
+        "ctaButton": {
+          "value": "Get Started",
+          "href": "#contact",
+          "style": {}
+        },
+        "background": {
+          "value": "rgba(0, 0, 0, 0.95)",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "navigation_section"
+      }
+    },
+    {
+      "component_name": "Hero",
+      "order_index": 1,
+      "ai_instructions": {
+        "content_guidelines": {
+          "title": "Main attention-grabbing title for the hero section",
+          "subtitle": "Supporting subtitle that explains the value proposition",
+          "ctaButtons": "Call-to-action buttons with text and action configuration",
+          "backgroundImage": "High-quality hero background image that represents the business"
+        },
+        "examples": {
+          "title": "Transform Your Digital Presence",
+          "subtitle": "We help businesses grow through innovative digital strategies and cutting-edge technology solutions.",
+          "ctaButtons": [
+            {
+              "value": "Get Started",
+              "style": {}
+            },
+            {
+              "value": "Learn More",
+              "style": {}
+            }
+          ],
+          "backgroundImage": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&q=80"
+        }
+      },
+      "default_data": {
+        "title": {
+          "value": "Transform Your Digital Presence",
+          "style": {}
+        },
+        "subtitle": {
+          "value": "We help businesses grow through innovative digital strategies and cutting-edge technology solutions.",
+          "style": {}
+        },
+        "buttons": [
+          {
+            "text": {
+              "value": "Get Started",
+              "style": {}
+            },
+            "icon": {
+              "value": "->",
+              "style": {}
+            },
+            "style": "primary",
+            "action": {
+              "type": "scroll_to_component",
+              "name": "Get Started Action",
+              "target": "about",
+              "options": {
+                "smooth": true,
+                "offset": -80
+              }
+            }
+          }
+        ],
+        "backgroundImage": {
+          "value": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=1200&q=80",
+          "alt": {
+            "value": "Digital transformation",
+            "style": {}
+          },
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        },
+        "overlayGradient": {
+          "value": "linear-gradient(to bottom right, rgba(0,0,0,0.7), rgba(0,0,0,0.3))",
+          "style": {}
+        },
+        "scrollIndicator": {
+          "value": "\u2193",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "hero_section"
+      }
+    },
+    {
+      "component_name": "About",
+      "order_index": 2,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Main title for the about section",
+          "description": "Detailed description about the business story and values",
+          "features": "Key features or benefits that highlight what makes the business special",
+          "image": "High-quality image that represents the business or product"
+        },
+        "examples": {
+          "sectionTitle": "ABOUT US",
+          "description": "Revolutionizing Brand Identity Through Creative Social Media Strategies That Drive Engagement, Build Connections, and Deliver Results.",
+          "features": [
+            {
+              "icon": {
+                "value": "M13 10V3L4 14h7v7l9-11h-7z",
+                "type": "svg"
+              },
+              "title": "Strategy",
+              "description": "Comprehensive social media strategies tailored to your brand goals."
+            },
+            {
+              "icon": {
+                "value": "M9 19v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6m-4 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0h6",
+                "type": "svg"
+              },
+              "title": "Analytics",
+              "description": "Detailed performance tracking and insights to optimize your presence."
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "ABOUT US",
+          "style": {}
+        },
+        "mainTitle": {
+          "value": "Transforming brands with",
+          "style": {}
+        },
+        "highlightedText": {
+          "value": "social media",
+          "style": {}
+        },
+        "description": {
+          "value": "Revolutionizing Brand Identity Through Creative Social Media Strategies That Drive Engagement, Build Connections, and Deliver Results Empowering Businesses to Stand Out, Reach Their Audience.",
+          "style": {}
+        },
+        "experienceYears": {
+          "value": "25+",
+          "style": {}
+        },
+        "experienceText": {
+          "value": "Years of experience",
+          "style": {}
+        },
+        "experienceSubtext": {
+          "value": "Social media marketing",
+          "style": {}
+        },
+        "moreAboutButton": {
+          "value": "More About",
+          "style": {}
+        },
+        "profileName": {
+          "value": "Sarah Mitchell",
+          "style": {}
+        },
+        "profileTitle": {
+          "value": "Marketing Director",
+          "style": {}
+        },
+        "profileImage": {
+          "value": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+          "alt": {
+            "value": "Sarah Mitchell",
+            "style": {}
+          },
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        },
+        "image": {
+          "value": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80",
+          "alt": {
+            "value": "Team collaboration",
+            "style": {}
+          },
+          "style": {}
+        },
+        "features": [
+          {
+            "icon": {
+              "value": "M13 10V3L4 14h7v7l9-11h-7z",
+              "style": {},
+              "type": "svg"
+            },
+            "title": {
+              "value": "Strategy",
+              "style": {}
+            },
+            "description": {
+              "value": "Comprehensive social media strategies tailored to your brand goals and target audience.",
+              "style": {}
+            }
+          },
+          {
+            "icon": {
+              "value": "M9 19v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6m-4 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0h6",
+              "style": {},
+              "type": "svg"
+            },
+            "title": {
+              "value": "Analytics",
+              "style": {}
+            },
+            "description": {
+              "value": "Detailed performance tracking and insights to optimize your social media presence.",
+              "style": {}
+            }
+          },
+          {
+            "icon": {
+              "value": "M17 8h2a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2v4l-4-4H9a1.994 1.994 0 0 1-2-2V10a2 2 0 0 1 2-2h8z",
+              "style": {},
+              "type": "svg"
+            },
+            "title": {
+              "value": "Engagement",
+              "style": {}
+            },
+            "description": {
+              "value": "Building meaningful connections and fostering community engagement across platforms.",
+              "style": {}
+            }
+          }
+        ]
+      },
+      "default_properties": {
+        "component_category": "about_section"
+      }
+    },
+    {
+      "component_name": "KeyFacts",
+      "order_index": 3,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Small title for the key facts section",
+          "mainTitle": "Main heading for the key facts section",
+          "highlightedText": "Highlighted text within the main title",
+          "consultationText": "Text for the consultation call-to-action",
+          "statistics": "Array of key statistics with numbers and descriptions",
+          "leftImage": "High-quality image showing team collaboration or social media work"
+        },
+        "examples": {
+          "sectionTitle": "KEY FACTS",
+          "mainTitle": "Key facts about our success",
+          "highlightedText": "facts",
+          "consultationText": "Get free consultation",
+          "statistics": [
+            {
+              "number": "235+",
+              "description": "With over 530 successful SEO projects completed."
+            },
+            {
+              "number": "25k+",
+              "description": "With over 530 successful SEO projects completed."
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "KEY FACTS",
+          "style": {}
+        },
+        "mainTitle": {
+          "value": "Key facts about our success",
+          "style": {}
+        },
+        "highlightedText": {
+          "value": "facts",
+          "style": {}
+        },
+        "consultationText": {
+          "value": "Get free consultation",
+          "style": {}
+        },
+        "statistics": [
+          {
+            "number": {
+              "value": "235+",
+              "style": {}
+            },
+            "description": {
+              "value": "With over 530 successful SEO projects completed.",
+              "style": {}
+            }
+          },
+          {
+            "number": {
+              "value": "25k+",
+              "style": {}
+            },
+            "description": {
+              "value": "With over 530 successful SEO projects completed.",
+              "style": {}
+            }
+          },
+          {
+            "number": {
+              "value": "97%",
+              "style": {}
+            },
+            "description": {
+              "value": "With over 530 successful SEO projects completed.",
+              "style": {}
+            }
+          },
+          {
+            "number": {
+              "value": "1.1k+",
+              "style": {}
+            },
+            "description": {
+              "value": "With over 530 successful SEO projects completed.",
+              "style": {}
+            }
+          }
+        ],
+        "leftImage": {
+          "value": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&h=400&fit=crop",
+          "alt": {
+            "value": "Team collaboration with social media",
+            "style": {}
+          },
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "key_facts_section"
+      }
+    },
+    {
+      "component_name": "WhyChooseUs",
+      "order_index": 4,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Small title for the why choose us section",
+          "mainTitle": "Main heading for the why choose us section",
+          "highlightedText": "Highlighted text within the main title",
+          "contactButton": "Button text for contact call-to-action",
+          "features": "Array of feature items with titles and descriptions",
+          "centerImage": "High-quality image of a person or team member"
+        },
+        "examples": {
+          "sectionTitle": "WHY CHOOSE US",
+          "mainTitle": "Creative social strategies",
+          "highlightedText": "social",
+          "contactButton": "Contact Us",
+          "features": [
+            {
+              "title": "Tailored Strategies",
+              "description": "We create customized social media strategies that align with your brand's unique goals and values."
+            },
+            {
+              "title": "Proven Results",
+              "description": "Our data-driven approach delivers measurable results and ROI for your social media investments."
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "WHY CHOOSE US",
+          "style": {}
+        },
+        "mainTitle": {
+          "value": "Creative social strategies",
+          "style": {}
+        },
+        "highlightedText": {
+          "value": "social",
+          "style": {}
+        },
+        "contactButton": {
+          "value": "Contact Us",
+          "style": {}
+        },
+        "features": [
+          {
+            "title": {
+              "value": "Tailored Strategies",
+              "style": {}
+            },
+            "description": {
+              "value": "We create customized social media strategies that align with your brand's unique goals and values.",
+              "style": {}
+            }
+          },
+          {
+            "title": {
+              "value": "Proven Results",
+              "style": {}
+            },
+            "description": {
+              "value": "Our data-driven approach delivers measurable results and ROI for your social media investments.",
+              "style": {}
+            }
+          },
+          {
+            "title": {
+              "value": "Expert Team",
+              "style": {}
+            },
+            "description": {
+              "value": "Our experienced professionals stay ahead of trends and platform updates to keep you competitive.",
+              "style": {}
+            }
+          },
+          {
+            "title": {
+              "value": "End-To-End Solutions",
+              "style": {}
+            },
+            "description": {
+              "value": "From strategy development to content creation and analytics, we handle every aspect of your social presence.",
+              "style": {}
+            }
+          }
+        ],
+        "centerImage": {
+          "value": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=400&h=400&fit=crop&crop=face",
+          "alt": {
+            "value": "Social media expert",
+            "style": {}
+          },
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "why_choose_us_section"
+      }
+    },
+    {
+      "component_name": "Services",
+      "order_index": 5,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Main heading for the services section",
+          "subtitle": "Supporting description explaining the service offerings",
+          "services": "Array of service items with titles, descriptions, and icons"
+        },
+        "examples": {
+          "sectionTitle": "Our Services",
+          "subtitle": "Comprehensive digital solutions to grow your business",
+          "services": [
+            {
+              "title": "Social Media Marketing",
+              "description": "Strategic social media campaigns that drive engagement and growth"
+            },
+            {
+              "title": "Web Development",
+              "description": "Custom websites and applications built with modern technologies"
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "Our Services",
+          "style": {}
+        },
+        "subtitle": {
+          "value": "Comprehensive digital solutions to grow your business",
+          "style": {}
+        },
+        "services": [
+          {
+            "title": {
+              "value": "Social Media Marketing",
+              "style": {}
+            },
+            "description": {
+              "value": "Strategic social media campaigns that drive engagement and growth",
+              "style": {}
+            },
+            "icon": {
+              "value": "M7 4V2a1 1 0 0 1 1-1h8a1 1 0 0 1 1 1v2h4a1 1 0 0 1 1 1v14a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V5a1 1 0 0 1 1-1h4z",
+              "style": {},
+              "type": "svg"
+            }
+          },
+          {
+            "title": {
+              "value": "Web Development",
+              "style": {}
+            },
+            "description": {
+              "value": "Custom websites and applications built with modern technologies",
+              "style": {}
+            },
+            "icon": {
+              "value": "M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4",
+              "style": {},
+              "type": "svg"
+            }
+          },
+          {
+            "title": {
+              "value": "Digital Strategy",
+              "style": {}
+            },
+            "description": {
+              "value": "Data-driven strategies to optimize your digital presence",
+              "style": {}
+            },
+            "icon": {
+              "value": "M9 19v-6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v6m-4 0V9a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v10m-6 0h6",
+              "style": {},
+              "type": "svg"
+            }
+          }
+        ],
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "services_section"
+      }
+    },
+    {
+      "component_name": "Testimonials",
+      "order_index": 6,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Main heading for the testimonials section",
+          "subtitle": "Supporting description encouraging trust and credibility",
+          "testimonials": "Array of customer testimonials with names, roles, content, ratings, and avatars"
+        },
+        "examples": {
+          "sectionTitle": "What Our Clients Say",
+          "subtitle": "Don't just take our word for it - hear from our satisfied clients!",
+          "testimonials": [
+            {
+              "name": "John Smith",
+              "role": "CEO, TechCorp",
+              "content": "The digital transformation they delivered exceeded our expectations.",
+              "rating": 5
+            },
+            {
+              "name": "Sarah Johnson",
+              "role": "Marketing Director",
+              "content": "Their social media strategy increased our engagement by 300%.",
+              "rating": 5
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "What Our Clients Say",
+          "style": {}
+        },
+        "subtitle": {
+          "value": "Don't just take our word for it - hear from our satisfied clients!",
+          "style": {}
+        },
+        "testimonials": [
+          {
+            "name": {
+              "value": "John Smith",
+              "style": {}
+            },
+            "role": {
+              "value": "CEO, TechCorp",
+              "style": {}
+            },
+            "content": {
+              "value": "The digital transformation they delivered exceeded our expectations. Our online presence has never been stronger.",
+              "style": {}
+            },
+            "rating": {
+              "value": 5,
+              "style": {}
+            },
+            "avatar": {
+              "value": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop&crop=face",
+              "alt": {
+                "value": "John Smith",
+                "style": {}
+              },
+              "style": {}
+            }
+          },
+          {
+            "name": {
+              "value": "Sarah Johnson",
+              "style": {}
+            },
+            "role": {
+              "value": "Marketing Director",
+              "style": {}
+            },
+            "content": {
+              "value": "Their social media strategy increased our engagement by 300%. The results speak for themselves!",
+              "style": {}
+            },
+            "rating": {
+              "value": 5,
+              "style": {}
+            },
+            "avatar": {
+              "value": "https://images.unsplash.com/photo-1494790108755-2616b612b786?w=150&h=150&fit=crop&crop=face",
+              "alt": {
+                "value": "Sarah Johnson",
+                "style": {}
+              },
+              "style": {}
+            }
+          }
+        ],
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "testimonials_section"
+      }
+    },
+    {
+      "component_name": "LatestBlog",
+      "order_index": 7,
+      "ai_instructions": {
+        "content_guidelines": {
+          "sectionTitle": "Small title for the blog section",
+          "mainTitle": "Main heading for the blog section",
+          "highlightedText": "Highlighted text within the main title",
+          "seeAllButton": "Button text to view all blog posts",
+          "blogPosts": "Array of blog post items with images, titles, and read more text"
+        },
+        "examples": {
+          "sectionTitle": "LATEST BLOG",
+          "mainTitle": "Insights from our",
+          "highlightedText": "experts",
+          "seeAllButton": "See All Post",
+          "blogPosts": [
+            {
+              "image": {
+                "value": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=250&fit=crop",
+                "alt": "Social Media Strategy"
+              },
+              "title": "How to Choose the Right Social Media Platforms for Your Brand",
+              "readMoreText": "Read More"
+            },
+            {
+              "image": {
+                "value": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=250&fit=crop",
+                "alt": "Digital Marketing"
+              },
+              "title": "Navigating the Digital Landscape Tips for Small Businesses",
+              "readMoreText": "Read More"
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "sectionTitle": {
+          "value": "LATEST BLOG",
+          "style": {}
+        },
+        "mainTitle": {
+          "value": "Insights from our",
+          "style": {}
+        },
+        "highlightedText": {
+          "value": "experts",
+          "style": {}
+        },
+        "seeAllButton": {
+          "value": "See All Post",
+          "style": {}
+        },
+        "blogPosts": [
+          {
+            "image": {
+              "value": "https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&h=250&fit=crop",
+              "alt": {
+                "value": "Social Media Strategy",
+                "style": {}
+              },
+              "style": {}
+            },
+            "title": {
+              "value": "How to Choose the Right Social Media Platforms for Your Brand",
+              "style": {}
+            },
+            "readMoreText": {
+              "value": "Read More",
+              "style": {}
+            }
+          },
+          {
+            "image": {
+              "value": "https://images.unsplash.com/photo-1551434678-e076c223a692?w=400&h=250&fit=crop",
+              "alt": {
+                "value": "Digital Marketing",
+                "style": {}
+              },
+              "style": {}
+            },
+            "title": {
+              "value": "Navigating the Digital Landscape Tips for Small Businesses",
+              "style": {}
+            },
+            "readMoreText": {
+              "value": "Read More",
+              "style": {}
+            }
+          },
+          {
+            "image": {
+              "value": "https://images.unsplash.com/photo-1552664730-d307ca884978?w=400&h=250&fit=crop",
+              "alt": {
+                "value": "Web Development",
+                "style": {}
+              },
+              "style": {}
+            },
+            "title": {
+              "value": "Web Development Essentials: What Every Business Needs",
+              "style": {}
+            },
+            "readMoreText": {
+              "value": "Read More",
+              "style": {}
+            }
+          }
+        ],
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "blog_section"
+      }
+    },
+    {
+      "component_name": "Contact",
+      "order_index": 8,
+      "default_data": {},
+      "default_properties": {
+        "component_category": "contact_section"
+      }
+    },
+    {
+      "component_name": "Footer",
+      "order_index": 9,
+      "ai_instructions": {
+        "content_guidelines": {
+          "companyName": "Company name for branding",
+          "description": "Company description and tagline",
+          "contactInfo": "Business contact details including address, phone, and email",
+          "quickLinks": "Navigation links to important pages",
+          "socialLinks": "Social media platform links with icons",
+          "newsletter": "Email subscription section with call-to-action",
+          "copyright": "Copyright notice and additional footer text"
+        },
+        "examples": {
+          "companyName": "Digital Agency",
+          "description": "Transforming businesses through innovative digital solutions and strategic marketing.",
+          "contactInfo": {
+            "address": "123 Digital Street, Tech City, TC 12345",
+            "phone": "(555) 123-DIGITAL",
+            "email": "hello@digitalagency.com"
+          },
+          "quickLinks": [
+            {
+              "value": "About Us",
+              "href": "#about"
+            },
+            {
+              "value": "Services",
+              "href": "#services"
+            },
+            {
+              "value": "Contact",
+              "href": "#contact"
+            }
+          ],
+          "socialLinks": [
+            {
+              "platform": "Facebook",
+              "icon": "\ud83d\udcd8",
+              "href": "#"
+            },
+            {
+              "platform": "Instagram",
+              "icon": "\ud83d\udcf7",
+              "href": "#"
+            }
+          ]
+        }
+      },
+      "default_data": {
+        "companyName": {
+          "value": "Digital Agency",
+          "style": {}
+        },
+        "description": {
+          "value": "Transforming businesses through innovative digital solutions and strategic marketing.",
+          "style": {}
+        },
+        "companyInfo": {
+          "name": {
+            "value": "Digital Agency",
+            "style": {}
+          },
+          "description": {
+            "value": "Transforming businesses through innovative digital solutions and strategic marketing.",
+            "style": {}
+          },
+          "logo": {
+            "value": "\ud83d\ude80",
+            "style": {}
+          }
+        },
+        "contactInfo": {
+          "address": {
+            "value": "123 Digital Street, Tech City, TC 12345",
+            "style": {}
+          },
+          "phone": {
+            "value": "(555) 123-DIGITAL",
+            "style": {}
+          },
+          "email": {
+            "value": "hello@digitalagency.com",
+            "style": {}
+          }
+        },
+        "quickLinks": [
+          {
+            "value": "About Us",
+            "href": "#about",
+            "style": {}
+          },
+          {
+            "value": "Services",
+            "href": "#services",
+            "style": {}
+          },
+          {
+            "value": "Blog",
+            "href": "#latest-blog",
+            "style": {}
+          },
+          {
+            "value": "Contact",
+            "href": "#contact",
+            "style": {}
+          }
+        ],
+        "socialLinks": [
+          {
+            "platform": "Facebook",
+            "icon": "\ud83d\udcd8",
+            "href": "#",
+            "style": {}
+          },
+          {
+            "platform": "Instagram",
+            "icon": "\ud83d\udcf7",
+            "href": "#",
+            "style": {}
+          },
+          {
+            "platform": "Twitter",
+            "icon": "\ud83d\udc26",
+            "href": "#",
+            "style": {}
+          },
+          {
+            "platform": "LinkedIn",
+            "icon": "\ud83d\udcbc",
+            "href": "#",
+            "style": {}
+          }
+        ],
+        "newsletter": {
+          "title": {
+            "value": "Digital Insights",
+            "style": {}
+          },
+          "description": {
+            "value": "Get the latest digital marketing tips and industry insights!",
+            "style": {}
+          },
+          "placeholder": {
+            "value": "Enter your email",
+            "style": {}
+          },
+          "buttonText": {
+            "value": "Subscribe",
+            "style": {}
+          }
+        },
+        "copyright": {
+          "value": "\u00a9 2024 Digital Agency. All rights reserved. Powered by innovation!",
+          "style": {}
+        },
+        "sectionBackground": {
+          "value": "#000000",
+          "style": {}
+        },
+        "quickLinksTitle": {
+          "value": "Quick Links",
+          "style": {}
+        },
+        "projectId": null,
+        "apiBaseUrl": null
+      },
+      "default_properties": {
+        "component_category": "footer_section"
+      }
+    }
+  ]
+}

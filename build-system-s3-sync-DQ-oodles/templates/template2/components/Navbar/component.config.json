@@ -1,0 +1,22 @@
+{
+  "name": "Navbar",
+  "props_schema": {
+    "logo": "object",
+    "brandName": "object", 
+    "isEditMode": "boolean",
+    "navItems": "array",
+    "ctaButton": "object",
+    "extraStyles": "object",
+    "projectSettings": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Navbar/Navbar.bundle.js",
+      "css": "external/template2/components/Navbar/Navbar.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Navbar/Navbar.standalone.bundle.js",
+      "css": "standalone/template2/components/Navbar/Navbar.standalone.css"
+    }
+  }
+}

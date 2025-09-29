@@ -1,0 +1,21 @@
+{
+  "name": "Howitworks",
+  "props_schema": {
+    "sectionTitle": "object",
+    "description": "object", 
+    "steps": "array",
+    "image": "object",
+    "fontAwesome": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Howitworks/Howitworks.bundle.js",
+      "css": "external/template2/components/Howitworks/Howitworks.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Howitworks/Howitworks.standalone.bundle.js",
+      "css": "standalone/template2/components/Howitworks/Howitworks.standalone.css"
+    }
+  }
+}

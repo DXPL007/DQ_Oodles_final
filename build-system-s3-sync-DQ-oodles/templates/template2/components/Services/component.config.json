@@ -1,0 +1,22 @@
+{
+  "name": "Services",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "seeAllButton": "object",
+    "services": "array",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Services/Services.bundle.js",
+      "css": "external/template2/components/Services/Services.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Services/Services.standalone.bundle.js",
+      "css": "standalone/template2/components/Services/Services.standalone.css"
+    }
+  }
+}

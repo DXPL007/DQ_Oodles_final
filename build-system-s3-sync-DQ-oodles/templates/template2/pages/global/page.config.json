@@ -1,0 +1,52 @@
+{
+  "name": "global",
+  "description": "Global page configuration for template1",
+  "page_components": [
+    {
+      "component_name": "Navbar",
+      "order_index": 0,
+      "ai_instructions": {
+        "content_guidelines": {
+          "logo": "Brand name or logo text for the navigation bar",
+          "menuItems": "Main navigation menu items linking to page sections",
+          "ctaButton": "Primary call-to-action button in the navigation"
+        },
+        "examples": {
+          "logo": "Sweet Treats",
+          "menuItems": [
+            { "value": "Home", "href": "#home" },
+            { "value": "About", "href": "#about" },
+            { "value": "Products", "href": "#products" },
+            { "value": "Contact", "href": "#contact" }
+          ],
+          "ctaButton": "Order Now"
+        }
+      },
+      "default_data": {
+        "logo": {
+          "value": "🍭 Sweet Treats",
+          "style": {}
+        },
+        "menuItems": [
+          { "value": "Home", "href": "#home", "style": {} },
+          { "value": "About", "href": "#about", "style": {} },
+          { "value": "Products", "href": "#projects", "style": {} },
+          { "value": "Reviews", "href": "#testimonials", "style": {} },
+          { "value": "Contact", "href": "#footer", "style": {} }
+        ],
+        "ctaButton": {
+          "value": "Order Now",
+          "href": "#projects",
+          "style": {}
+        },
+        "background": {
+          "value": "rgba(255, 255, 255, 0.95)",
+          "style": {}
+        }
+      },
+      "default_properties": {
+        "component_category": "navigation_section"
+      }
+    }
+  ]
+}

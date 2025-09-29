@@ -1,0 +1,23 @@
+{
+  "name": "KeyFacts",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "consultationText": "object",
+    "statistics": "array",
+    "leftImage": "object",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/KeyFacts/KeyFacts.bundle.js",
+      "css": "external/template2/components/KeyFacts/KeyFacts.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/KeyFacts/KeyFacts.standalone.bundle.js",
+      "css": "standalone/template2/components/KeyFacts/KeyFacts.standalone.css"
+    }
+  }
+}

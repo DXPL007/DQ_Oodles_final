@@ -1,0 +1,25 @@
+{
+  "name": "Hero",
+  "props_schema": {
+    "headline": "object",
+    "highlightedText": "object", 
+    "description": "object",
+    "primaryButton": "object",
+    "secondaryButton": "object",
+    "mainImage": "object",
+    "clientCount": "object",
+    "clientLabel": "object",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Hero/Hero.bundle.js",
+      "css": "external/template2/components/Hero/Hero.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Hero/Hero.standalone.bundle.js",
+      "css": "standalone/template2/components/Hero/Hero.standalone.css"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Footer",
+  "props_schema": {
+    "companyInfo": "object",
+    "companyName": "object",
+    "description": "object",
+    "contactInfo": "object",
+    "quickLinks": "array",
+    "socialLinks": "array",
+    "newsletter": "object",
+    "copyright": "object",
+    "projectSettings": "object",
+    "projectId": "string",
+    "apiBaseUrl": "string"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template1/components/Footer/Footer.bundle.js",
+      "css": "external/template1/components/Footer/Footer.css"
+    },
+    "standalone": {
+      "js": "standalone/template1/components/Footer/Footer.standalone.bundle.js",
+      "css": "standalone/template1/components/Footer/Footer.standalone.css"
+    }
+  }
+}

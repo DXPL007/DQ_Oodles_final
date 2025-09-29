@@ -1,0 +1,12 @@
+Note on Testing without OpenAI API Calls:
+
+If you're testing a feature that does not directly involve OpenAI API calls, you can use sample data files instead of making actual API requests. This helps in saving costs.
+
+To do this:
+
+Go to public/index.js.
+Find the generateWithAI function.
+Locate the lines where sample JSON data files are imported (they might be commented out).
+Uncomment the appropriate import line.
+Change the file name if necessary to match the sample data you want to use.
+This allows the app to simulate API responses using static data during development or testing.

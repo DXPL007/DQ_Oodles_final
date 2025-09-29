@@ -1,0 +1,31 @@
+{
+  "name": "Whatwedo",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "titleEnd": "object",
+    "description": "object",
+    "featureTitle": "object",
+    "discoverButton": "object",
+    "mainImage": "object",
+    "topRightImage": "object",
+    "bottomRightImage": "object",
+    "satisfiedClients": "object",
+    "clientsLabel": "object",
+    "clientsSubtext": "object",
+    "features": "array",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Whatwedo/Whatwedo.bundle.js",
+      "css": "external/template2/components/Whatwedo/Whatwedo.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Whatwedo/Whatwedo.standalone.bundle.js",
+      "css": "standalone/template2/components/Whatwedo/Whatwedo.standalone.css"
+    }
+  }
+}

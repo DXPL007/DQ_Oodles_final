@@ -1,0 +1,27 @@
+{
+  "name": "Contact",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object",
+    "highlightedText": "object",
+    "titleEnd": "object",
+    "description": "object",
+    "formFields": "object",
+    "submitButton": "object",
+    "sectionBackground": "object",
+    "extraStyles": "object",
+    "projectId": "string",
+    "apiBaseUrl": "string",
+    "projectSettings": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/Contact/Contact.bundle.js",
+      "css": "external/template2/components/Contact/Contact.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/Contact/Contact.standalone.bundle.js",
+      "css": "standalone/template2/components/Contact/Contact.standalone.css"
+    }
+  }
+} 

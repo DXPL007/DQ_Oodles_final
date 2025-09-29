@@ -1,0 +1,1067 @@
+{
+    "name": "Ausestar",
+    "description": "Discover a world of premium car accessories at Ausestar. Whether you want to enhance comfort, style, or performance, we have curated the best selection just for you. From sleek interior details to robust exterior upgrades, our products cater to every car enthusiast. Enjoy an unbeatable shopping experience with free shipping and a satisfaction guarantee.",
+    "Website_Styles": {
+      "colors": {
+        "primary": "#213147",
+        "secondary": "#FFB400",
+        "tertiary": "#F6F7FB"
+      },
+      "font_family": "Arial, Helvetica, sans-serif"
+    },
+    "seo": {
+      "title": "Ausestar - Premium Car Accessories & Upgrades Online",
+      "description": "Shop the best car accessories at Ausestar. Discover curated products for comfort, style, and performance. Enjoy free shipping & satisfaction guaranteed on every order.",
+      "keywords": [
+        "car accessories",
+        "car interior upgrades",
+        "car exterior upgrades",
+        "premium car products",
+        "car gadgets",
+        "automotive ecommerce",
+        "car customization",
+        "Ausestar"
+      ]
+    },
+    "global_elements": [
+      {
+        "id": "header_section2",
+        "name": "header",
+        "content": {
+          "all_images": [],
+          "logo": {
+            "text": "Ausestar",
+            "url": "/"
+          },
+          "nav_links": [
+            { "name": "Home", "href": "#home" },
+            { "name": "Shop", "href": "#shop" },
+            { "name": "Categories", "href": "#categories" },
+            { "name": "About Us", "href": "#about" },
+            { "name": "Team", "href": "#team" },
+            { "name": "Contact", "href": "#contact" }
+          ],
+          "action_icons": [
+            { "type": "cart", "icon": "shopping_cart", "url": "#cart", "badge_count": "2" },
+            { "type": "wishlist", "icon": "favorite", "url": "#wishlist", "badge_count": "4" },
+            { "type": "user", "icon": "person", "url": "#account", "badge_count": "" }
+          ],
+          "search_overlay": {
+            "title": "Search for Car Accessories",
+            "placeholder": "Search product, brand, or keyword...",
+            "button_icon": "search"
+          },
+          "keyword": "car-accessories-navigation"
+        },
+        "styles": [
+          {
+            "backgroundColor": "#213147"
+          }
+        ]
+      },
+      {
+        "id": "footer_section2",
+        "name": "footer",
+        "content": {
+          "all_images": [],
+          "company_info": {
+            "name": "Ausestar",
+            "description": "Your one-stop shop for premium car accessories. Upgrade your drive today.",
+            "address": {
+              "icon": "location_on",
+              "text": "123 Motorway Avenue, Sydney, Australia"
+            },
+            "phone": {
+              "icon": "phone",
+              "text": "+61 123 456 789"
+            },
+            "email": {
+              "icon": "email",
+              "text": "support@ausestar.com"
+            }
+          },
+          "social_links": [
+            {
+              "name": "Facebook",
+              "icon": "facebook",
+              "url": "https://facebook.com/ausestar"
+            },
+            {
+              "name": "Instagram",
+              "icon": "instagram",
+              "url": "https://instagram.com/ausestar"
+            },
+            {
+              "name": "Twitter",
+              "icon": "twitter",
+              "url": "https://twitter.com/ausestar"
+            },
+            {
+              "name": "YouTube",
+              "icon": "youtube",
+              "url": "https://youtube.com/@ausestar"
+            }
+          ],
+          "footer_links": {
+            "company": [
+              { "name": "About Us", "href": "#about" },
+              { "name": "Team", "href": "#team" },
+              { "name": "Careers", "href": "#" },
+              { "name": "Contact", "href": "#contact" },
+              { "name": "Blog", "href": "#" }
+            ],
+            "shop": [
+              { "name": "Shop All", "href": "#shop" },
+              { "name": "New Arrivals", "href": "#" },
+              { "name": "Best Sellers", "href": "#" },
+              { "name": "Gift Cards", "href": "#" },
+              { "name": "Sale", "href": "#" }
+            ],
+            "support": [
+              { "name": "Shipping Info", "href": "#" },
+              { "name": "Returns & Refunds", "href": "#" },
+              { "name": "Track Order", "href": "#" },
+              { "name": "FAQ", "href": "#" },
+              { "name": "Contact Support", "href": "#contact" }
+            ],
+            "policies": [
+              { "name": "Privacy Policy", "href": "#" },
+              { "name": "Terms of Service", "href": "#" },
+              { "name": "Cookie Policy", "href": "#" },
+              { "name": "Accessibility", "href": "#" },
+              { "name": "Sitemap", "href": "#" }
+            ]
+          },
+          "newsletter": {
+            "title": "Stay Connected",
+            "description": "Subscribe to receive exclusive offers and product updates.",
+            "placeholder": "Enter your email address",
+            "button_icon": "send"
+          },
+          "secure_payments": [
+            { "icon": "credit_card", "text": "Secure Payments" },
+            { "icon": "https", "text": "SSL Encrypted" }
+          ],
+          "bottom_footer": {
+            "copyright": "© 2024 Ausestar. All rights reserved.",
+            "payment_methods": [
+              "visa",
+              "mastercard",
+              "amex",
+              "paypal",
+              "applepay"
+            ]
+          },
+          "keyword": "car-accessories-ecommerce-footer"
+        },
+        "styles": [
+          {
+            "backgroundColor": "#213147"
+          }
+        ]
+      }
+    ],
+    "pages": [
+      {
+        "name": "Home",
+        "slug": "home",
+        "seo": {
+          "title": "Ausestar | Premium Car Accessories Online | Home",
+          "description": "Shop top-quality car accessories for style, comfort, and performance at Ausestar. Explore best sellers, trending categories, and new arrivals.",
+          "keywords": [
+            "car accessories Ausestar",
+            "interior upgrades",
+            "exterior upgrades",
+            "featured car products",
+            "shop premium car accessories"
+          ]
+        },
+        "elements": [
+          {
+            "id": "hero_section2",
+            "name": "hero_section",
+            "content": {
+              "all_images": [
+                "customer_avatar_1",
+                "customer_avatar_2",
+                "customer_avatar_3",
+                "customer_avatar_4",
+                "hero_image"
+              ],
+              "badge": { "text": "Premium Quality" },
+              "title": { "main": "Drive In Style", "highlight": "Shop Car Accessories" },
+              "description": "Transform your vehicle with Ausestar’s curated range of car accessories. Enjoy free shipping, secure checkout, and a satisfaction guarantee.",
+              "ctas": [
+                { "text": "Shop Featured Products", "url": "#shop" },
+                { "text": "Browse Categories", "url": "#categories" }
+              ],
+              "customer_avatars": [
+                {
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1139793/pexels-photo-1139793.jpeg",
+                    "keyword": "car-user-driver",
+                    "alt": "Happy customer with car accessories"
+                  }
+                },
+                {
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg",
+                    "keyword": "auto-customer-profile",
+                    "alt": "Customer showcasing car product"
+                  }
+                },
+                {
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/3775122/pexels-photo-3775122.jpeg",
+                    "keyword": "woman-driver-portrait",
+                    "alt": "Satisfied female car owner"
+                  }
+                },
+                {
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1394060/pexels-photo-1394060.jpeg",
+                    "keyword": "car-enthusiast-fan",
+                    "alt": "Car enthusiast smiling"
+                  }
+                }
+              ],
+              "rating": { "score": "4.9", "review_count": "1800" },
+              "hero_image": {
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+                  "keyword": "modern-car-dashboard-interior",
+                  "alt": "Premium car interior showcasing accessories"
+                },
+                "overlay": {
+                  "title": "Today's Offer: Free Shipping",
+                  "price": "Shop Now",
+                  "cta": {
+                    "text": "See Deals",
+                    "url": "#shop"
+                  }
+                }
+              },
+              "keyword": "car-accessories-hero"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#F6F7FB"
+              }
+            ]
+          },
+          {
+            "id": "categories_section2",
+            "name": "categories_section",
+            "content": {
+              "all_images": [
+                "category_image_1",
+                "category_image_2",
+                "category_image_3",
+                "category_image_4"
+              ],
+              "header": {
+                "title": "Shop by Category",
+                "description": "Find your perfect car accessory across our curated categories."
+              },
+              "categories": [
+                {
+                  "id": "cat-interior",
+                  "name": "Interior Accessories",
+                  "itemCount": "36",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-interior-dashboard",
+                    "alt": "Car interior dashboard with premium features"
+                  },
+                  "color": "#FFB400",
+                  "link": { "text": "Explore Interior", "url": "#shop-interior" }
+                },
+                {
+                  "id": "cat-exterior",
+                  "name": "Exterior Upgrades",
+                  "itemCount": "28",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+                    "keyword": "car-exterior-detailing",
+                    "alt": "Car exterior with stylish accessories"
+                  },
+                  "color": "#0C3C78",
+                  "link": { "text": "Explore Exterior", "url": "#shop-exterior" }
+                },
+                {
+                  "id": "cat-performance",
+                  "name": "Performance Parts",
+                  "itemCount": "22",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg",
+                    "keyword": "engine-performance-car",
+                    "alt": "Performance parts in a car engine bay"
+                  },
+                  "color": "#39A388",
+                  "link": { "text": "Boost Performance", "url": "#shop-performance" }
+                },
+                {
+                  "id": "cat-tech",
+                  "name": "Tech & Gadgets",
+                  "itemCount": "19",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-gadgets-tech",
+                    "alt": "Car dashboard with tech gadgets"
+                  },
+                  "color": "#E94F37",
+                  "link": { "text": "Shop Gadgets", "url": "#shop-tech" }
+                }
+              ],
+              "subcategories": [
+                { "id": "sub-comfort", "name": "Comfort", "itemCount": "12", "icon": "weekend", "link": { "url": "#shop-comfort" } },
+                { "id": "sub-lighting", "name": "Lighting", "itemCount": "8", "icon": "wb_incandescent", "link": { "url": "#shop-lighting" } },
+                { "id": "sub-audio", "name": "Audio", "itemCount": "10", "icon": "volume_up", "link": { "url": "#shop-audio" } },
+                { "id": "sub-care", "name": "Car Care", "itemCount": "6", "icon": "build", "link": { "url": "#shop-care" } },
+                { "id": "sub-storage", "name": "Storage", "itemCount": "7", "icon": "storage", "link": { "url": "#shop-storage" } },
+                { "id": "sub-security", "name": "Security", "itemCount": "9", "icon": "security", "link": { "url": "#shop-security" } }
+              ],
+              "keyword": "car-accessories-categories"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#FFFFFF"
+              }
+            ]
+          },
+          {
+            "id": "featured_products_section2",
+            "name": "featured_products_section",
+            "content": {
+              "all_images": [
+                "product_image_1",
+                "product_image_2",
+                "product_image_3",
+                "product_image_4",
+                "product_image_5",
+                "product_image_6",
+                "product_image_7",
+                "product_image_8"
+              ],
+              "header": {
+                "title": "Featured Car Accessories",
+                "description": "Discover our best sellers and trending products loved by car enthusiasts."
+              },
+              "categories": [
+                "Interior",
+                "Exterior",
+                "Performance",
+                "Gadgets",
+                "Care"
+              ],
+              "products": [
+                {
+                  "id": "pr1",
+                  "name": "Luxury Steering Wheel Cover",
+                  "price": "$29.99",
+                  "originalPrice": "$39.99",
+                  "rating": "4.8",
+                  "reviewCount": "220",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1111364/pexels-photo-1111364.jpeg",
+                    "keyword": "steering-wheel-car",
+                    "alt": "Luxury leather steering wheel cover"
+                  },
+                  "category": ["Interior", "Comfort"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr2",
+                  "name": "LED Ambient Lighting Kit",
+                  "price": "$49.99",
+                  "originalPrice": "$69.99",
+                  "rating": "4.7",
+                  "reviewCount": "180",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-interior-lights",
+                    "alt": "LED ambient lighting kit installed in car interior"
+                  },
+                  "category": ["Interior", "Lighting"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr3",
+                  "name": "Dash Cam Pro 1080p",
+                  "price": "$85.00",
+                  "originalPrice": "$99.00",
+                  "rating": "4.9",
+                  "reviewCount": "340",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/248747/pexels-photo-248747.jpeg",
+                    "keyword": "car-dash-cam",
+                    "alt": "Dash cam installed on car windshield"
+                  },
+                  "category": ["Tech", "Security"],
+                  "isNew": "true",
+                  "isSale": "false"
+                },
+                {
+                  "id": "pr4",
+                  "name": "Premium Seat Organizer",
+                  "price": "$19.99",
+                  "originalPrice": "$24.99",
+                  "rating": "4.6",
+                  "reviewCount": "151",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/264369/pexels-photo-264369.jpeg",
+                    "keyword": "car-seat-organizer",
+                    "alt": "Premium seat organizer in car"
+                  },
+                  "category": ["Interior", "Storage"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr5",
+                  "name": "Wireless Car Charger",
+                  "price": "$34.95",
+                  "originalPrice": "$44.95",
+                  "rating": "4.8",
+                  "reviewCount": "175",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1104768/pexels-photo-1104768.jpeg",
+                    "keyword": "wireless-car-charger",
+                    "alt": "Wireless charging device in car"
+                  },
+                  "category": ["Tech", "Gadgets"],
+                  "isNew": "true",
+                  "isSale": "false"
+                },
+                {
+                  "id": "pr6",
+                  "name": "All-Weather Floor Mats",
+                  "price": "$89.99",
+                  "originalPrice": "$120.00",
+                  "rating": "4.7",
+                  "reviewCount": "98",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-floor-mats",
+                    "alt": "Durable all-weather floor mats in car"
+                  },
+                  "category": ["Car Care"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr7",
+                  "name": "Window Tint Film Roll",
+                  "price": "$60.00",
+                  "originalPrice": "$75.00",
+                  "rating": "4.5",
+                  "reviewCount": "44",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+                    "keyword": "car-window-tint",
+                    "alt": "Professional car window tint film"
+                  },
+                  "category": ["Exterior"],
+                  "isNew": "false",
+                  "isSale": "false"
+                },
+                {
+                  "id": "pr8",
+                  "name": "Mobile Battery Jump Starter",
+                  "price": "$105.00",
+                  "originalPrice": "$120.00",
+                  "rating": "4.8",
+                  "reviewCount": "72",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/248747/pexels-photo-248747.jpeg",
+                    "keyword": "car-battery-jump-starter",
+                    "alt": "Portable jump starter in car"
+                  },
+                  "category": ["Gadgets", "Performance"],
+                  "isNew": "true",
+                  "isSale": "false"
+                }
+              ],
+              "cta_button": {
+                "text": "Shop All Products",
+                "url": "#shop"
+              },
+              "keyword": "featured-car-accessories"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#F6F7FB"
+              }
+            ]
+          },
+          {
+            "id": "about_section2",
+            "name": "about_section",
+            "content": {
+              "all_images": ["about_image"],
+              "header": {
+                "label": "About Ausestar",
+                "title": "Our Mission & Story",
+                "descriptions": [
+                  "At Ausestar, we're passionate about helping car enthusiasts express their personal style and improve their driving experience. Our Australian-based team is dedicated to selecting only high-quality, innovative car accessories that blend design and function.",
+                  "With years of industry expertise, strong supplier partnerships, and a focus on outstanding service, we ensure that every product meets our standards and delights our customers."
+                ]
+              },
+              "features": [
+                {
+                  "icon": "local_shipping",
+                  "title": "Free Shipping",
+                  "description": "Enjoy free shipping on every order across Australia."
+                },
+                {
+                  "icon": "star",
+                  "title": "Top Quality",
+                  "description": "Only the best products selected to meet your needs."
+                },
+                {
+                  "icon": "sentiment_satisfied",
+                  "title": "Customer Satisfaction",
+                  "description": "Hassle-free returns and satisfaction guaranteed."
+                },
+                {
+                  "icon": "credit_card",
+                  "title": "Secure Payments",
+                  "description": "Your data is protected through encrypted transactions."
+                }
+              ],
+              "stats": [
+                { "icon": "emoji_people", "number": "10,000+", "label": "Happy Customers" },
+                { "icon": "assignment_turned_in", "number": "500+", "label": "Products Curated" },
+                { "icon": "store", "number": "25+", "label": "Trusted Brands" },
+                { "icon": "public", "number": "100%", "label": "Australian Owned" }
+              ],
+              "image": {
+                "file_path": "https://images.pexels.com/photos/243538/pexels-photo-243538.jpeg",
+                "keyword": "team-together-car-accessories",
+                "alt": "Ausestar team discussing car accessories"
+              },
+              "cta_button": {
+                "text": "Meet Our Team",
+                "url": "#team"
+              },
+              "keyword": "about-premium-car-accessories"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#FFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Shop",
+        "slug": "shop",
+        "seo": {
+          "title": "Shop Car Accessories | Ausestar",
+          "description": "Browse and shop featured, new, and best-selling car accessories at Ausestar. Free shipping on all orders.",
+          "keywords": [
+            "car accessories shop",
+            "car covers",
+            "car mats",
+            "LED kits",
+            "car gadgets",
+            "Ausestar products"
+          ]
+        },
+        "elements": [
+          {
+            "id": "featured_products_section2",
+            "name": "featured_products_section",
+            "content": {
+              "all_images": [
+                "product_image_1",
+                "product_image_2",
+                "product_image_3",
+                "product_image_4",
+                "product_image_5",
+                "product_image_6",
+                "product_image_7",
+                "product_image_8"
+              ],
+              "header": {
+                "title": "Explore Our Products",
+                "description": "Shop must-have accessories for every vehicle. All featured products come with Ausestar’s full guarantee."
+              },
+              "categories": [
+                "Interior",
+                "Exterior",
+                "Tech & Gadgets",
+                "Performance",
+                "Care"
+              ],
+              "products": [
+                {
+                  "id": "pr1",
+                  "name": "Luxury Steering Wheel Cover",
+                  "price": "$29.99",
+                  "originalPrice": "$39.99",
+                  "rating": "4.8",
+                  "reviewCount": "220",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1111364/pexels-photo-1111364.jpeg",
+                    "keyword": "steering-wheel-car",
+                    "alt": "Luxury leather steering wheel cover"
+                  },
+                  "category": ["Interior", "Comfort"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr2",
+                  "name": "LED Ambient Lighting Kit",
+                  "price": "$49.99",
+                  "originalPrice": "$69.99",
+                  "rating": "4.7",
+                  "reviewCount": "180",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-interior-lights",
+                    "alt": "LED ambient lighting kit installed in car interior"
+                  },
+                  "category": ["Interior", "Lighting"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr3",
+                  "name": "Dash Cam Pro 1080p",
+                  "price": "$85.00",
+                  "originalPrice": "$99.00",
+                  "rating": "4.9",
+                  "reviewCount": "340",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/248747/pexels-photo-248747.jpeg",
+                    "keyword": "car-dash-cam",
+                    "alt": "Dash cam installed on car windshield"
+                  },
+                  "category": ["Tech", "Security"],
+                  "isNew": "true",
+                  "isSale": "false"
+                },
+                {
+                  "id": "pr4",
+                  "name": "Premium Seat Organizer",
+                  "price": "$19.99",
+                  "originalPrice": "$24.99",
+                  "rating": "4.6",
+                  "reviewCount": "151",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/264369/pexels-photo-264369.jpeg",
+                    "keyword": "car-seat-organizer",
+                    "alt": "Premium seat organizer in car"
+                  },
+                  "category": ["Interior", "Storage"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr5",
+                  "name": "Wireless Car Charger",
+                  "price": "$34.95",
+                  "originalPrice": "$44.95",
+                  "rating": "4.8",
+                  "reviewCount": "175",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1104768/pexels-photo-1104768.jpeg",
+                    "keyword": "wireless-car-charger",
+                    "alt": "Wireless charging device in car"
+                  },
+                  "category": ["Tech", "Gadgets"],
+                  "isNew": "true",
+                  "isSale": "false"
+                },
+                {
+                  "id": "pr6",
+                  "name": "All-Weather Floor Mats",
+                  "price": "$89.99",
+                  "originalPrice": "$120.00",
+                  "rating": "4.7",
+                  "reviewCount": "98",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-floor-mats",
+                    "alt": "Durable all-weather floor mats in car"
+                  },
+                  "category": ["Car Care"],
+                  "isNew": "false",
+                  "isSale": "true"
+                },
+                {
+                  "id": "pr7",
+                  "name": "Window Tint Film Roll",
+                  "price": "$60.00",
+                  "originalPrice": "$75.00",
+                  "rating": "4.5",
+                  "reviewCount": "44",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+                    "keyword": "car-window-tint",
+                    "alt": "Professional car window tint film"
+                  },
+                  "category": ["Exterior"],
+                  "isNew": "false",
+                  "isSale": "false"
+                },
+                {
+                  "id": "pr8",
+                  "name": "Mobile Battery Jump Starter",
+                  "price": "$105.00",
+                  "originalPrice": "$120.00",
+                  "rating": "4.8",
+                  "reviewCount": "72",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/248747/pexels-photo-248747.jpeg",
+                    "keyword": "car-battery-jump-starter",
+                    "alt": "Portable jump starter in car"
+                  },
+                  "category": ["Gadgets", "Performance"],
+                  "isNew": "true",
+                  "isSale": "false"
+                }
+              ],
+              "cta_button": {
+                "text": "Browse All",
+                "url": "#shop"
+              },
+              "keyword": "shop-car-accessories"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#F6F7FB"
+              }
+            ]
+          },
+          {
+            "id": "newsletter_section2",
+            "name": "newsletter_section",
+            "content": {
+              "all_images": ["newsletter_image"],
+              "header": {
+                "icon": "mail_outline",
+                "title": "Get Exclusive Offers",
+                "description": "Subscribe for updates, new arrivals, and exclusive discounts on car accessories."
+              },
+              "form": {
+                "placeholder": "Your email address",
+                "button": {
+                  "text": "Subscribe",
+                  "success_text": "Thank you for subscribing!",
+                  "icon": "send",
+                  "success_icon": "check_circle"
+                }
+              },
+              "privacy_notice": "Unsubscribe any time. We respect your privacy.",
+              "social_links": [
+                {
+                  "name": "Facebook",
+                  "icon": "facebook",
+                  "url": "https://facebook.com/ausestar"
+                },
+                {
+                  "name": "Instagram",
+                  "icon": "instagram",
+                  "url": "https://instagram.com/ausestar"
+                },
+                {
+                  "name": "Twitter",
+                  "icon": "twitter",
+                  "url": "https://twitter.com/ausestar"
+                },
+                {
+                  "name": "YouTube",
+                  "icon": "youtube",
+                  "url": "https://youtube.com/@ausestar"
+                }
+              ],
+              "image": {
+                "file_path": "https://images.pexels.com/photos/358070/pexels-photo-358070.jpeg",
+                "keyword": "car-accessories-newsletter",
+                "alt": "Auto gadget and email symbol - newsletter"
+              },
+              "keyword": "car-accessories-newsletter"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#FFFFFF"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "name": "About & Team",
+        "slug": "about-team",
+        "seo": {
+          "title": "About Ausestar & Our Team",
+          "description": "Meet the people behind Ausestar. Learn about our mission and values in delivering the best car accessories.",
+          "keywords": ["Ausestar team", "about car accessories company", "premium car accessories", "auto specialist team"]
+        },
+        "elements": [
+          {
+            "id": "about_section2",
+            "name": "about_section",
+            "content": {
+              "all_images": ["about_image"],
+              "header": {
+                "label": "About Ausestar",
+                "title": "Australian Owned, Driven By Passion",
+                "descriptions": [
+                  "Ausestar was born from a love of cars and a vision to simplify car upgrades for fellow enthusiasts. Every product is handpicked and tested for real value.",
+                  "We’re committed to offering only the best and being there for you every step of your shopping journey."
+                ]
+              },
+              "features": [
+                {
+                  "icon": "local_shipping",
+                  "title": "Fast, Free Delivery",
+                  "description": "We cover shipping costs so you can focus on your next drive."
+                },
+                {
+                  "icon": "star_half",
+                  "title": "Thousands of 5-Star Reviews",
+                  "description": "Trusted and rated by other car lovers."
+                },
+                {
+                  "icon": "security",
+                  "title": "Secure Shopping",
+                  "description": "Your safety is guaranteed—shop with confidence!"
+                },
+                {
+                  "icon": "autorenew",
+                  "title": "Easy Returns",
+                  "description": "No fuss returns and exchanges if you’re not fully satisfied."
+                }
+              ],
+              "stats": [
+                { "icon": "thumb_up", "number": "4.9/5", "label": "Average Rating" },
+                { "icon": "group", "number": "8", "label": "Team Members" },
+                { "icon": "attach_money", "number": "Free", "label": "Shipping Australia-wide" },
+                { "icon": "emoji_events", "number": "12", "label": "Industry Awards" }
+              ],
+              "image": {
+                "file_path": "https://images.pexels.com/photos/243538/pexels-photo-243538.jpeg",
+                "keyword": "ausestar-team-collaboration",
+                "alt": "Friendly team collaborating at Ausestar"
+              },
+              "cta_button": {
+                "text": "Contact Us",
+                "url": "#contact"
+              },
+              "keyword": "about-our-mission-premium-accessories"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#F6F7FB"
+              }
+            ]
+          },
+          {
+            "id": "team_section2",
+            "name": "team_section",
+            "content": {
+              "all_images": [
+                "team_image_1",
+                "team_image_2",
+                "team_image_3",
+                "team_image_4"
+              ],
+              "header": {
+                "badge": "Meet the Team",
+                "title": "Driven By Enthusiasm",
+                "description": "Meet our passionate and knowledgeable crew dedicated to bringing you the best in car accessories."
+              },
+              "team_members": [
+                {
+                  "id": "tm1",
+                  "name": "Liam Walker",
+                  "position": "Founder & CEO",
+                  "bio": "Liam brings over 15 years of experience in the auto parts industry and a vision for empowering car enthusiasts.",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg",
+                    "keyword": "young-businessman-car",
+                    "alt": "Liam Walker, CEO of Ausestar"
+                  },
+                  "social": {
+                    "linkedin": "https://linkedin.com/in/liamwalker",
+                    "twitter": "https://twitter.com/liamauto",
+                    "instagram": "https://instagram.com/ausestar"
+                  }
+                },
+                {
+                  "id": "tm2",
+                  "name": "Emily Carter",
+                  "position": "Head of Products",
+                  "bio": "Emily oversees product curation and ensures every accessory adds both style and function to your car.",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1181696/pexels-photo-1181696.jpeg",
+                    "keyword": "woman-smiling-professional",
+                    "alt": "Emily Carter, Head of Products"
+                  },
+                  "social": {
+                    "linkedin": "https://linkedin.com/in/emilycarter",
+                    "twitter": "https://twitter.com/emcarter_auto",
+                    "instagram": "https://instagram.com/emily.auto"
+                  }
+                },
+                {
+                  "id": "tm3",
+                  "name": "Noah Kim",
+                  "position": "Customer Experience Lead",
+                  "bio": "Noah is dedicated to creating a smooth and delightful experience for every Ausestar customer.",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg",
+                    "keyword": "young-man-glasses-customer-support",
+                    "alt": "Noah Kim, Customer Experience Lead"
+                  },
+                  "social": {
+                    "linkedin": "https://linkedin.com/in/noahkim",
+                    "twitter": "https://twitter.com/noahkim",
+                    "instagram": "https://instagram.com/noah.carattitude"
+                  }
+                },
+                {
+                  "id": "tm4",
+                  "name": "Sophie Lee",
+                  "position": "Marketing Manager",
+                  "bio": "Sophie connects Ausestar with car lovers nationwide through creative campaigns and authentic engagement.",
+                  "image": {
+                    "file_path": "https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg",
+                    "keyword": "young-woman-executive",
+                    "alt": "Sophie Lee, Marketing Manager"
+                  },
+                  "social": {
+                    "linkedin": "https://linkedin.com/in/sophielee",
+                    "twitter": "https://twitter.com/sophielee_aus",
+                    "instagram": "https://instagram.com/sophieonwheels"
+                  }
+                }
+              ],
+              "cta": {
+                "text": "Join Our Team",
+                "url": "#careers"
+              },
+              "keyword": "ausestar-car-accessories-team"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#FFFFFF"
+              }
+            ]
+          },
+          {
+            "id": "testimonials_section2",
+            "name": "testimonials_section",
+            "content": {
+              "all_images": [
+                "customer_image_1",
+                "customer_image_2",
+                "customer_image_3",
+                "customer_image_4",
+                "product_image_1",
+                "product_image_2",
+                "product_image_3",
+                "product_image_4"
+              ],
+              "header": {
+                "badge": "Testimonials",
+                "title": "Why Customers Love Ausestar",
+                "description": "Real stories from real car enthusiasts about their Ausestar experience."
+              },
+              "testimonials": [
+                {
+                  "id": "test1",
+                  "name": "Alex R.",
+                  "location": "Melbourne",
+                  "rating": "5",
+                  "text": "The quality is top-notch and the fast shipping blew me away. My interior looks incredible!",
+                  "customer_image": {
+                    "file_path": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg",
+                    "keyword": "satisfied-customer-man",
+                    "alt": "Happy customer Alex R."
+                  },
+                  "product_image": {
+                    "file_path": "https://images.pexels.com/photos/93398/pexels-photo-93398.jpeg",
+                    "keyword": "car-interior-customer-product",
+                    "alt": "Purchased car interior upgrade"
+                  },
+                  "product_name": "LED Ambient Lighting Kit"
+                },
+                {
+                  "id": "test2",
+                  "name": "Priya S.",
+                  "location": "Sydney",
+                  "rating": "5",
+                  "text": "I was able to find the perfect seat organizer—and it arrived in just two days, free shipping and all.",
+                  "customer_image": {
+                    "file_path": "https://images.pexels.com/photos/1181696/pexels-photo-1181696.jpeg",
+                    "keyword": "female-car-owner-smiling",
+                    "alt": "Happy customer Priya S."
+                  },
+                  "product_image": {
+                    "file_path": "https://images.pexels.com/photos/264369/pexels-photo-264369.jpeg",
+                    "keyword": "car-seat-organizer-product",
+                    "alt": "Purchased seat organizer"
+                  },
+                  "product_name": "Premium Seat Organizer"
+                },
+                {
+                  "id": "test3",
+                  "name": "Jacob W.",
+                  "location": "Brisbane",
+                  "rating": "4.5",
+                  "text": "The dash cam works brilliantly. I feel much safer on the road—thank you Ausestar!",
+                  "customer_image": {
+                    "file_path": "https://images.pexels.com/photos/2379005/pexels-photo-2379005.jpeg",
+                    "keyword": "man-driving-happy",
+                    "alt": "Happy customer Jacob W."
+                  },
+                  "product_image": {
+                    "file_path": "https://images.pexels.com/photos/248747/pexels-photo-248747.jpeg",
+                    "keyword": "car-dash-cam-product",
+                    "alt": "Installed dash cam"
+                  },
+                  "product_name": "Dash Cam Pro 1080p"
+                },
+                {
+                  "id": "test4",
+                  "name": "Monica K.",
+                  "location": "Adelaide",
+                  "rating": "5",
+                  "text": "Great service, awesome gadgets, and super easy returns. Highly recommend to all auto fans.",
+                  "customer_image": {
+                    "file_path": "https://images.pexels.com/photos/1130626/pexels-photo-1130626.jpeg",
+                    "keyword": "female-car-customer",
+                    "alt": "Happy customer Monica K."
+                  },
+                  "product_image": {
+                    "file_path": "https://images.pexels.com/photos/1104768/pexels-photo-1104768.jpeg",
+                    "keyword": "wireless-charger-car-product",
+                    "alt": "Wireless charging device"
+                  },
+                  "product_name": "Wireless Car Charger"
+                }
+              ],
+              "cta": {
+                "text": "See More Reviews",
+                "url": "#reviews"
+              },
+              "keyword": "car-accessory-customer-testimonials"
+            },
+            "styles": [
+              {
+                "backgroundColor": "#F6F7FB"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }

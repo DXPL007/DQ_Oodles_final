@@ -1,0 +1,24 @@
+{
+  "name": "WhyChooseUs",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "contactButton": "object",
+    "features": "array",
+    "centerImage": "object",
+    "socialMediaIcons": "array",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/WhyChooseUs/WhyChooseUs.bundle.js",
+      "css": "external/template2/components/WhyChooseUs/WhyChooseUs.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/WhyChooseUs/WhyChooseUs.standalone.bundle.js",
+      "css": "standalone/template2/components/WhyChooseUs/WhyChooseUs.standalone.css"
+    }
+  }
+}

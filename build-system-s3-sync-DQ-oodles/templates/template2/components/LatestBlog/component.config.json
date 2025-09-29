@@ -1,0 +1,22 @@
+{
+  "name": "LatestBlog",
+  "props_schema": {
+    "sectionTitle": "object",
+    "mainTitle": "object", 
+    "highlightedText": "object",
+    "seeAllButton": "object",
+    "blogPosts": "array",
+    "sectionBackground": "object",
+    "extraStyles": "object"
+  },
+  "cdn_paths": {
+    "external": {
+      "js": "external/template2/components/LatestBlog/LatestBlog.bundle.js",
+      "css": "external/template2/components/LatestBlog/LatestBlog.css"
+    },
+    "standalone": {
+      "js": "standalone/template2/components/LatestBlog/LatestBlog.standalone.bundle.js",
+      "css": "standalone/template2/components/LatestBlog/LatestBlog.standalone.css"
+    }
+  }
+}

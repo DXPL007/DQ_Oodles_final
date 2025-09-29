@@ -1,0 +1,12 @@
+// Images now served from public/images/ as static files
+export const Placeholder = '/images/placehoder.png'
+export const BannerLogin = '/images/banner-login.png'
+export const LogoSmall = '/images/logo-small.svg'
+export const DashboardBanner = '/images/dashboard-banner.png'
+export const MyWebsites = '/images/my-websites.png'
+export const LoginBanner = '/images/banner-login.png'
+export const AuthBanner = '/images/banner-auth.png'
+export const upgradeBg = '/images/upgrade.png'
+export const HeroBannerImg = '/images/hero-banner1.png'
+export const AboutUsImg = '/images/about-us.png'
+export const Logo = '/images/logo.svg'

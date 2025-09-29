@@ -1,0 +1,841 @@
+{
+  "name": "Oriana Power",
+  "description": "Oriana Power delivers end-to-end solar EPC, RESCO & CAPEX solutions, making your transition to sustainable power simple and reliable.",
+  "Website_Styles": {
+    "colors": {
+      "primary": "#F4B400",
+      "secondary": "#4CAF50",
+      "tertiary": "#1976D2"
+    },
+    "font_family": "Segoe UI, Arial, Helvetica, sans-serif"
+  },
+  "seo": {
+    "title": "Oriana Power | End-to-End Solar EPC, RESCO & CAPEX Solutions",
+    "description": "Oriana Power offers turn-key solar EPC solutions for industrial, commercial and institutional clients. We provide reliable RESCO and CAPEX models for a smooth transition to solar energy.",
+    "keywords": [
+      "Oriana Power",
+      "Solar EPC",
+      "RESCO solutions",
+      "CAPEX solar",
+      "sustainable energy",
+      "solar power company",
+      "industrial solar",
+      "commercial solar"
+    ]
+  },
+  "pages": [
+    {
+      "name": "Home",
+      "slug": "home",
+      "seo": {
+        "title": "Oriana Power | Reliable Solar EPC & Energy Solutions",
+        "description": "Make the switch to solar easy with Oriana Power. Discover our EPC, RESCO, and CAPEX services designed for seamless sustainable power adoption.",
+        "keywords": [
+          "solar energy",
+          "EPC solar",
+          "energy solutions",
+          "Oriana Power",
+          "sustainable power"
+        ]
+      },
+      "elements": [
+        {
+          "id": "hero_section1",
+          "name": "hero_section",
+          "content": {
+            "all_images": ["image"],
+            "image": {
+              "file_path": "https://images.pexels.com/photos/159397/pexels-photo-159397.jpeg",
+              "keyword": "solar-panel-power-plant",
+              "alt": "Large solar panels under bright sky"
+            },
+            "header": {
+              "label": "Leading Solar EPC Partner",
+              "title": "Unlock Sustainable Power with Oriana",
+              "description": "Modern solar EPC, RESCO & CAPEX solutions for your business. Make your transition to clean energy simple, seamless, and cost-effective."
+            },
+            "buttons": [
+              {
+                "text": "Our Services",
+                "icon": "solar_power",
+                "style": "primary"
+              },
+              {
+                "text": "Contact Us",
+                "icon": "send",
+                "style": "secondary"
+              }
+            ],
+            "scroll_indicator": {
+              "icon": "expand_more"
+            },
+            "keyword": "solar-energy-plant"
+          },
+          "styles": [
+            {
+              "backgroundOverlay": "linear-gradient(90deg, rgba(255,255,255,0.3) 0%, rgba(244,180,0,0.10) 100%)"
+            }
+          ]
+        },
+        {
+          "id": "about_section1",
+          "name": "about_section",
+          "content": {
+            "all_images": ["image"],
+            "header": {
+              "label": "About Oriana Power",
+              "title": "Who We Are",
+              "description": "Oriana Power is dedicated to driving the clean energy revolution with reliable solar EPC, RESCO & CAPEX solutions."
+            },
+            "image": {
+              "file_path": "https://images.pexels.com/photos/4254168/pexels-photo-4254168.jpeg",
+              "keyword": "solar-engineer",
+              "alt": "Engineer inspecting solar panels at site"
+            },
+            "stats": [
+              {
+                "value": "150+",
+                "label": "MW Installed"
+              },
+              {
+                "value": "120+",
+                "label": "Clients"
+              },
+              {
+                "value": "10+",
+                "label": "Countries"
+              },
+              {
+                "value": "8",
+                "label": "Years of Expertise"
+              }
+            ],
+            "content_section": {
+              "title": "Specialized in Scalable, Reliable Solar Power",
+              "description": "Oriana Power delivers turnkey EPC projects and innovative RESCO and CAPEX models—empowering industries, businesses and institutions to achieve energy independence. Our expert team ensures end-to-end project execution and ongoing support."
+            },
+            "features": [
+              {
+                "icon": "bolt",
+                "title": "Complete EPC Services",
+                "description": "From concept to commissioning, Oriana is your trusted EPC partner."
+              },
+              {
+                "icon": "payments",
+                "title": "Flexible Finance Models",
+                "description": "Choose from RESCO or CAPEX according to your business goals."
+              },
+              {
+                "icon": "eco",
+                "title": "Sustainable Technology",
+                "description": "Maximizing clean energy adoption with state-of-the-art solutions."
+              },
+              {
+                "icon": "support_agent",
+                "title": "Ongoing Support",
+                "description": "Comprehensive after-sales & O&M services for peace of mind."
+              }
+            ],
+            "keyword": "solar-team"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#FFFDF6"
+            }
+          ]
+        },
+        {
+          "id": "services_section1",
+          "name": "services_section",
+          "content": {
+            "all_images": [],
+            "header": {
+              "label": "Our Services",
+              "title": "Comprehensive Solar Solutions",
+              "description": "Tailored for industry, business, and institutions – choose the right path to clean power."
+            },
+            "services": [
+              {
+                "icon": "settings_suggest",
+                "title": "End-to-End EPC",
+                "description": "Turnkey engineering, procurement, and construction for reliable, optimized solar installations.",
+                "color": "#F4B400",
+                "iconColor": "#1976D2",
+                "hoverColor": "#E8A800",
+                "link": {
+                  "text": "Learn More",
+                  "url": "#"
+                }
+              },
+              {
+                "icon": "attach_money",
+                "title": "RESCO Model",
+                "description": "Go green with zero upfront investment; we build, own, and operate your solar plant.",
+                "color": "#4CAF50",
+                "iconColor": "#388E3C",
+                "hoverColor": "#388E3C",
+                "link": {
+                  "text": "See How It Works",
+                  "url": "#"
+                }
+              },
+              {
+                "icon": "account_balance",
+                "title": "CAPEX Model",
+                "description": "Take full ownership of your solar power investment and maximize savings.",
+                "color": "#1976D2",
+                "iconColor": "#F4B400",
+                "hoverColor": "#1565C0",
+                "link": {
+                  "text": "Read Details",
+                  "url": "#"
+                }
+              },
+              {
+                "icon": "engineering",
+                "title": "Operations & Maintenance",
+                "description": "Keep your solar assets performing at their best with our skilled O&M services.",
+                "color": "#7CB342",
+                "iconColor": "#388E3C",
+                "hoverColor": "#558B2F",
+                "link": {
+                  "text": "Contact O&M Experts",
+                  "url": "#"
+                }
+              },
+              {
+                "icon": "support",
+                "title": "Technical Consulting",
+                "description": "Get advice and technical support for every phase of your solar journey.",
+                "color": "#FFA726",
+                "iconColor": "#8D6E63",
+                "hoverColor": "#FFB300",
+                "link": {
+                  "text": "Speak with Consultant",
+                  "url": "#"
+                }
+              },
+              {
+                "icon": "group",
+                "title": "Project Development",
+                "description": "Site selection, permitting, feasibility studies & project planning made easy.",
+                "color": "#64B5F6",
+                "iconColor": "#1976D2",
+                "hoverColor": "#1976D2",
+                "link": {
+                  "text": "Start Your Project",
+                  "url": "#"
+                }
+              }
+            ],
+            "keyword": "solar-service"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "id": "contact_section1",
+          "name": "contact_section",
+          "content": {
+            "all_images": [],
+            "header": {
+              "label": "Contact Us",
+              "title": "Let’s Discuss Your Project",
+              "description": "Our experts are ready to help you start or scale your solar energy journey."
+            },
+            "contact_info": [
+              {
+                "icon": "place",
+                "title": "Office Address",
+                "details": [
+                  "Oriana Power, 524, Udyog Vihar Phase IV, Gurugram, Haryana",
+                  "India, 122016"
+                ]
+              },
+              {
+                "icon": "phone",
+                "title": "Call Us",
+                "details": [
+                  "+91 12345 67890",
+                  "+91 98765 43210"
+                ]
+              },
+              {
+                "icon": "email",
+                "title": "Email",
+                "details": [
+                  "info@orianapower.com",
+                  "support@orianapower.com"
+                ]
+              }
+            ],
+            "social_links": [
+              {
+                "platform": "LinkedIn",
+                "url": "https://www.linkedin.com/company/orianapower/"
+              },
+              {
+                "platform": "Twitter",
+                "url": "https://twitter.com/OrianaPower"
+              },
+              {
+                "platform": "Facebook",
+                "url": "https://facebook.com/OrianaPower"
+              },
+              {
+                "platform": "Instagram",
+                "url": "https://instagram.com/Oriana.Power"
+              }
+            ],
+            "form": {
+              "title": "Send Us a Message",
+              "fields": [
+                {
+                  "name": "name",
+                  "label": "Your Name",
+                  "type": "text",
+                  "placeholder": "Enter your name",
+                  "required": true
+                },
+                {
+                  "name": "email",
+                  "label": "Your Email",
+                  "type": "email",
+                  "placeholder": "you@company.com",
+                  "required": true
+                },
+                {
+                  "name": "phone",
+                  "label": "Phone Number",
+                  "type": "tel",
+                  "placeholder": "Optional",
+                  "required": false
+                },
+                {
+                  "name": "subject",
+                  "label": "Subject",
+                  "type": "select",
+                  "placeholder": "Select topic",
+                  "options": [
+                    "General Inquiry",
+                    "Solar EPC",
+                    "RESCO/Finance",
+                    "CAPEX Project",
+                    "Support/Other"
+                  ],
+                  "required": true
+                },
+                {
+                  "name": "message",
+                  "label": "Message",
+                  "type": "textarea",
+                  "placeholder": "How can we help you?",
+                  "required": true
+                }
+              ],
+              "submit_button": {
+                "text": "Submit",
+                "icon": "send"
+              },
+              "success_message": "Thank you for reaching out! We will get back to you shortly."
+            },
+            "keyword": "solar-contact"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#FFF8E1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Our Projects",
+      "slug": "projects",
+      "seo": {
+        "title": "Solar EPC Projects | Oriana Power Portfolio",
+        "description": "Browse Oriana Power’s successful solar EPC, RESCO, and CAPEX project case studies across commercial, industrial, and institutional sectors.",
+        "keywords": [
+          "solar projects",
+          "EPC portfolio",
+          "Oriana Power case studies",
+          "industrial solar",
+          "commercial solar",
+          "renewable projects"
+        ]
+      },
+      "elements": [
+        {
+          "id": "projects_section",
+          "name": "projects_section",
+          "content": {
+            "all_images": [
+              "project_image_1",
+              "project_image_2",
+              "project_image_3",
+              "project_image_4"
+            ],
+            "header": {
+              "badge": "Showcase",
+              "title": "Selected Projects",
+              "description": "Real-world results from our EPC, RESCO and CAPEX solutions for leading enterprises."
+            },
+            "projects": [
+              {
+                "title": "Rooftop Solar for Tech Plant",
+                "category": "Industrial EPC",
+                "location": "Gurgaon, India",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/914844/pexels-photo-914844.jpeg",
+                  "keyword": "solar-rooftop-industry",
+                  "alt": "Rooftop solar panels on industrial building"
+                },
+                "stats": {
+                  "capacity": "3 MW",
+                  "impact": "4,000 tons CO2 saved/year"
+                },
+                "url": "#"
+              },
+              {
+                "title": "Corporate Office Solar Power",
+                "category": "Commercial RESCO",
+                "location": "Delhi, India",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/386148/pexels-photo-386148.jpeg",
+                  "keyword": "solar-panels-corporate-office",
+                  "alt": "Solar panels installed on commercial building roof"
+                },
+                "stats": {
+                  "capacity": "1.5 MW",
+                  "impact": "2,100 tons CO2 saved/year"
+                },
+                "url": "#"
+              },
+              {
+                "title": "Solar Park for Educational Campus",
+                "category": "Institutional CAPEX",
+                "location": "Jaipur, India",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/139304/pexels-photo-139304.jpeg",
+                  "keyword": "solar-park-campus",
+                  "alt": "Solar park installed at university campus"
+                },
+                "stats": {
+                  "capacity": "2 MW",
+                  "impact": "2,800 tons CO2 saved/year"
+                },
+                "url": "#"
+              },
+              {
+                "title": "Warehouse Solar Capex Project",
+                "category": "Logistics CAPEX",
+                "location": "Mumbai, India",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/159220/pexels-photo-159220.jpeg",
+                  "keyword": "solar-panel-warehouse",
+                  "alt": "Solar panels at warehouse rooftop"
+                },
+                "stats": {
+                  "capacity": "800 kW",
+                  "impact": "1,000 tons CO2 saved/year"
+                },
+                "url": "#"
+              }
+            ],
+            "cta": {
+              "text": "View All Projects",
+              "url": "#"
+            },
+            "keyword": "solar-projects"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#F7FAFC"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Why Oriana",
+      "slug": "why-oriana",
+      "seo": {
+        "title": "Why Choose Oriana Power | Solar Expertise & Team",
+        "description": "See what sets Oriana Power apart: our expert team, happy clients, and trusted industry relationships.",
+        "keywords": [
+          "solar industry experts",
+          "Oriana team",
+          "client testimonials",
+          "trusted solar company"
+        ]
+      },
+      "elements": [
+        {
+          "id": "team_section1",
+          "name": "team_section",
+          "content": {
+            "all_images": [
+              "member_image_1",
+              "member_image_2",
+              "member_image_3",
+              "member_image_4"
+            ],
+            "header": {
+              "label": "Our Leadership",
+              "title": "Meet the Team",
+              "description": "Our strength lies in expertise. Meet Oriana’s leadership and project management team."
+            },
+            "team_members": [
+              {
+                "name": "Rajat Gupta",
+                "role": "Founder & CEO",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/1138903/pexels-photo-1138903.jpeg",
+                  "keyword": "ceo-portrait",
+                  "alt": "CEO Rajat Gupta smiling at office"
+                },
+                "bio": "Rajat brings 15+ years of industry experience, driving Oriana Power’s growth and vision.",
+                "social": {
+                  "linkedin": "https://www.linkedin.com/in/rajatgupta/",
+                  "twitter": "https://twitter.com/rajatgupta",
+                  "email": "mailto:rajat@orianapower.com"
+                }
+              },
+              {
+                "name": "Ananya Mehra",
+                "role": "Head of Projects",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/3778601/pexels-photo-3778601.jpeg",
+                  "keyword": "project-manager-portrait",
+                  "alt": "Head of Projects Ananya Mehra at project site"
+                },
+                "bio": "With a background in engineering, Ananya oversees seamless delivery of every solar project.",
+                "social": {
+                  "linkedin": "https://www.linkedin.com/in/ananyamehra/",
+                  "twitter": "https://twitter.com/ananyamehra",
+                  "email": "mailto:ananya@orianapower.com"
+                }
+              },
+              {
+                "name": "Siddharth Verma",
+                "role": "Technical Lead",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/614810/pexels-photo-614810.jpeg",
+                  "keyword": "technical-lead-portrait",
+                  "alt": "Technical Lead Siddharth Verma working"
+                },
+                "bio": "Siddharth leads the technical team, ensuring top-notch system design and performance.",
+                "social": {
+                  "linkedin": "https://www.linkedin.com/in/siddharthverma/",
+                  "twitter": "https://twitter.com/sidverma",
+                  "email": "mailto:siddharth@orianapower.com"
+                }
+              },
+              {
+                "name": "Priya Sharma",
+                "role": "Client Services",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/1181696/pexels-photo-1181696.jpeg",
+                  "keyword": "client-service-expert-portrait",
+                  "alt": "Client Services Priya Sharma smiling"
+                },
+                "bio": "Priya ensures that all client needs are met with professionalism and efficiency.",
+                "social": {
+                  "linkedin": "https://www.linkedin.com/in/priyasharma/",
+                  "twitter": "https://twitter.com/priyasharma",
+                  "email": "mailto:priya@orianapower.com"
+                }
+              }
+            ],
+            "keyword": "solar-team-people"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#FFFFFF"
+            }
+          ]
+        },
+        {
+          "id": "testimonials_section1",
+          "name": "testimonials_section",
+          "content": {
+            "all_images": [
+              "testimonial_image_1",
+              "testimonial_image_2",
+              "testimonial_image_3"
+            ],
+            "header": {
+              "label": "Client Stories",
+              "title": "What Our Clients Say",
+              "description": "Trusted by industry leaders. See why businesses choose Oriana Power for solar transformation."
+            },
+            "testimonials": [
+              {
+                "id": "testimonial_1",
+                "name": "Kirti Singh",
+                "position": "Director, Tech Innovate Ltd.",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg",
+                  "keyword": "businesswoman-portrait",
+                  "alt": "Client Kirti Singh giving testimonial"
+                },
+                "rating": "5",
+                "quote": "Oriana’s professionalism and technical strength ensured our solar project’s success from start to finish."
+              },
+              {
+                "id": "testimonial_2",
+                "name": "Vikram Anand",
+                "position": "COO, Global Warehouses",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/1707828/pexels-photo-1707828.jpeg",
+                  "keyword": "businessman-portrait",
+                  "alt": "Client Vikram Anand testimonial"
+                },
+                "rating": "5",
+                "quote": "We achieved immediate savings and reliable energy. Highly recommended solar EPC provider."
+              },
+              {
+                "id": "testimonial_3",
+                "name": "Dr. Asha Gupta",
+                "position": "Principal, Campus University",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/733872/pexels-photo-733872.jpeg",
+                  "keyword": "principal-portrait",
+                  "alt": "Client Dr. Asha Gupta testimonial"
+                },
+                "rating": "5",
+                "quote": "Their team delivered a top-quality solar park that matched our campus sustainability vision."
+              }
+            ],
+            "keyword": "client-testimonials"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#F4F7ED"
+            }
+          ]
+        },
+        {
+          "id": "news_section",
+          "name": "news_section",
+          "content": {
+            "all_images": [
+              "article_image_1",
+              "article_image_2",
+              "article_image_3"
+            ],
+            "header": {
+              "badge": "Latest News",
+              "title": "Industry & Oriana Updates",
+              "description": "Stay informed about solar innovations, company milestones, and sector news."
+            },
+            "articles": [
+              {
+                "title": "Oriana Commissions 10MW Plant in Rajasthan",
+                "excerpt": "Oriana Power successfully delivers a state-of-the-art solar power project for a major industrial client.",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/356036/pexels-photo-356036.jpeg",
+                  "keyword": "solar-commissioning",
+                  "alt": "Engineers commissioning a solar power plant"
+                },
+                "date": "2024-03-10",
+                "author": "Editorial Team",
+                "category": "Company",
+                "url": "#"
+              },
+              {
+                "title": "Renewable Energy Insights: India’s Growth",
+                "excerpt": "Exploring new policy landscapes and fast-growing adoption of solar power in India.",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/157039/pexels-photo-157039.jpeg",
+                  "keyword": "energy-analyst",
+                  "alt": "Energy analyst presenting data"
+                },
+                "date": "2024-02-21",
+                "author": "Guest Author",
+                "category": "Industry",
+                "url": "#"
+              },
+              {
+                "title": "Financial Models: RESCO vs. CAPEX Explained",
+                "excerpt": "Understand how to choose between RESCO & CAPEX models for your next solar investment.",
+                "image": {
+                  "file_path": "https://images.pexels.com/photos/4386378/pexels-photo-4386378.jpeg",
+                  "keyword": "finance-expert",
+                  "alt": "Finance consultant analyzing charts"
+                },
+                "date": "2024-01-25",
+                "author": "Finance Desk",
+                "category": "Finance",
+                "url": "#"
+              }
+            ],
+            "cta": {
+              "text": "All News & Updates",
+              "url": "#"
+            },
+            "keyword": "solar-news"
+          },
+          "styles": [
+            {
+              "backgroundColor": "#FFFFFF"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "global_elements": [
+    {
+      "id": "header_section1",
+      "name": "header",
+      "content": {
+        "all_images": [],
+        "logo": {
+          "text": "Oriana Power",
+          "icon": "<svg width=\"32\" height=\"32\" viewBox=\"0 0 32 32\" fill=\"none\"><circle cx=\"16\" cy=\"16\" r=\"16\" fill=\"#F4B400\"></circle><path d=\"M16 7L18.09 12.26L24 13.27L19.5 17.14L20.82 23.02L16 20L11.18 23.02L12.5 17.14L8 13.27L13.91 12.26L16 7Z\" fill=\"#FFF\"></path></svg>"
+        },
+        "nav_links": [
+          {
+            "text": "Home",
+            "url": "/#"
+          },
+          {
+            "text": "Projects",
+            "url": "/projects"
+          },
+          {
+            "text": "Why Oriana",
+            "url": "/why-oriana"
+          }
+        ],
+        "cta_button": {
+          "text": "Contact",
+          "url": "/#contact_section1"
+        },
+        "keyword": "solar-header-logo"
+      },
+      "styles": [
+        {
+          "backgroundColor": "#FFFDE4",
+          "scrolledBackgroundColor": "#FFF8E1",
+          "textColor": "#333333",
+          "scrolledTextColor": "#4CAF50"
+        }
+      ]
+    },
+    {
+      "id": "footer_section1",
+      "name": "footer",
+      "content": {
+        "all_images": [],
+        "company_info": {
+          "name": "Oriana Power",
+          "description": "Delivering solar EPC, RESCO & CAPEX solutions for a brighter, cleaner tomorrow.",
+          "social_links": [
+            {
+              "platform": "LinkedIn",
+              "url": "https://www.linkedin.com/company/orianapower/"
+            },
+            {
+              "platform": "Facebook",
+              "url": "https://facebook.com/OrianaPower"
+            },
+            {
+              "platform": "Twitter",
+              "url": "https://twitter.com/OrianaPower"
+            }
+          ]
+        },
+        "quick_links": [
+          {
+            "text": "Home",
+            "url": "/#"
+          },
+          {
+            "text": "Projects",
+            "url": "/projects"
+          },
+          {
+            "text": "About",
+            "url": "/#about_section1"
+          },
+          {
+            "text": "Services",
+            "url": "/#services_section1"
+          },
+          {
+            "text": "Contact",
+            "url": "/#contact_section1"
+          },
+          {
+            "text": "News",
+            "url": "/why-oriana#news_section"
+          }
+        ],
+        "services": [
+          {
+            "text": "EPC Services",
+            "url": "/#services_section1"
+          },
+          {
+            "text": "RESCO Model",
+            "url": "/#services_section1"
+          },
+          {
+            "text": "CAPEX Model",
+            "url": "/#services_section1"
+          },
+          {
+            "text": "O&M Services",
+            "url": "/#services_section1"
+          },
+          {
+            "text": "Technical Consulting",
+            "url": "/#services_section1"
+          },
+          {
+            "text": "Project Development",
+            "url": "/#services_section1"
+          }
+        ],
+        "contact_info": [
+          {
+            "icon": "phone",
+            "text": "+91 12345 67890"
+          },
+          {
+            "icon": "email",
+            "text": "info@orianapower.com"
+          },
+          {
+            "icon": "place",
+            "text": "524, Udyog Vihar IV, Gurugram, Haryana"
+          }
+        ],
+        "newsletter": {
+          "title": "Subscribe for Updates",
+          "input_placeholder": "Your email address",
+          "button_icon": "mail"
+        },
+        "copyright": {
+          "text": "© 2024 Oriana Power. All rights reserved.",
+          "signature": {
+            "text": "With solar passion",
+            "icon": "solar_power"
+          }
+        },
+        "keyword": "solar-footer"
+      },
+      "styles": [
+        {
+          "backgroundColor": "#FFFDE4",
+          "copyrightBackgroundColor": "#F4B400"
+        }
+      ]
+    }
+  ]
+}
